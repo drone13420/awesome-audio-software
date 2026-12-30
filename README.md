@@ -58,6 +58,7 @@ _VST, LV2, CLAP, AU, and standalone audio processing plugins and plugin hosts._
 - [MODEP](https://blokas.io/modep/) - Virtual `LV2` audio-plugin host and pedalboard (`MOD-UI` / `MOD-HOST` emulator) for Linux and Raspberry Pi (see also [archived image builder](https://github.com/BlokasLabs/modep), `BSD-3-Clause`).
 - [Neural Amp Modeler (NAM)](https://github.com/sdatkinson/NeuralAmpModelerPlugin) - Open-source deep-learning guitar amplifier and pedal modeling plugin in `VST3`, `AU`, and standalone formats (`MIT`).
 - [NeuralPi](https://github.com/GuitarML/NeuralPi) - Real-time neural-network amplifier and audio effects emulator built for Linux and Raspberry Pi (`GPL-3.0`).
+- [Neutone SDK](https://github.com/Neutone/neutone_sdk) - Open-source PyTorch SDK for wrapping and running real-time neural audio and voice-processing models inside DAWs via the `Neutone` `VST3`/`AU` plugin (`LGPL-2.1`).
 - [pi-Stomp](https://github.com/TreeFallSound/pi-stomp) - Open-source Linux/Raspberry Pi multi-effects platform running 600+ `LV2` effects, Neural Amp Models (`NAM`), and synth plugins with web-based pedalboard routing (`AGPL-3.0`, [manual](https://treefallsound.github.io/pistomp-manual/home/)).
 
 </details>
@@ -149,6 +150,7 @@ _Neural singing voice synthesis, vocal conversion, speech synthesis, stem separa
 - [DDSP-SVC](https://github.com/yxlllc/DDSP-SVC) - Real-time end-to-end singing voice conversion (`SVC`) system based on Differentiable Digital Signal Processing (`DDSP`) with fast training and low hardware requirements (`MIT`).
 - [DiffSinger (OpenVPI)](https://github.com/openvpi/DiffSinger) - Actively maintained shallow-diffusion singing voice synthesis (`SVS`) engine supporting expressive pitch, variance, and acoustic modeling for custom neural voicebanks (`Apache-2.0`; based on [MoonInTheRiver/DiffSinger](https://github.com/MoonInTheRiver/DiffSinger), `MIT`).
 - [Fish Diffusion](https://github.com/fishaudio/fish-diffusion) - Modular open-source PyTorch training and inference framework for singing voice conversion (`SVC`), singing voice synthesis (`SVS`), and TTS (`MIT`).
+- [kNN-VC](https://github.com/bshall/knn-vc) - Simple, high-intelligibility any-to-any voice conversion using k-nearest neighbors over self-supervised `WavLM` speech representations.
 - [MakeDiffSinger](https://github.com/openvpi/MakeDiffSinger) - Dataset preparation pipelines and alignment tools for building custom `DiffSinger` singing voicebanks from vocal recordings (`BSD-3-Clause`).
 - [NNSVS](https://github.com/nnsvs/nnsvs) - Neural network-based singing voice synthesis library powering `ENUNU` AI singers in `OpenUtau` and `UTAU` (`MIT`).
 - [OpenUtau](https://github.com/openutau/OpenUtau) - Cross-platform open-source singing synthesis workstation and piano-roll vocal editor supporting `DiffSinger` neural voicebanks, `ENUNU`, and `UTAU` resamplers (`MIT`).
@@ -157,14 +159,27 @@ _Neural singing voice synthesis, vocal conversion, speech synthesis, stem separa
 - [Seed-VC](https://github.com/Plachtaa/seed-vc) - Zero-shot speech and singing voice conversion (`SVC`) framework with real-time inference support (archived; `GPL-3.0`).
 - [So-VITS-SVC](https://github.com/svc-develop-team/so-vits-svc) - SoftVC VITS singing voice conversion (`SVC`) framework for neural vocal timbre transfer (archived; `AGPL-3.0`).
 - [SoulX-Singer](https://github.com/Soul-AILab/SoulX-Singer) - High-fidelity zero-shot singing voice synthesis (`SVS`) and singing voice conversion model generating realistic vocals from lyrics, MIDI, or reference singing (`Apache-2.0`).
+- [TCSinger 2](https://github.com/AaronZ345/TCSinger2) - Customizable multilingual zero-shot singing voice synthesis (`SVS`) model supporting vocal style transfer and audio or text prompt control (`MIT`).
+- [TuneLab](https://github.com/LiuYunPlayer/TuneLab) - Extensible open-source singing voice synthesis editor supporting multiple synthesis engines, project formats, effects, scripting, and built-in AI assistance (`MIT`).
+- [UtaFormatix3](https://github.com/sdercolin/utaformatix3) - Cross-platform utility for converting vocal synthesizer projects across `VSQX`, `UST`, `SVP`, `MusicXML`, `MIDI`, and `OpenUtau` formats.
+- [VISinger 2](https://github.com/zhangyongmao/VISinger2) - End-to-end neural singing voice synthesis (`SVS`) model pairing a variational autoencoder with a DSP-enhanced synthesizer.
+- [VOICEVOX](https://github.com/VOICEVOX/voicevox) - Open-source Japanese speech and singing voice synthesis (`Song` / `Humming`) workstation with a built-in piano-roll vocal editor.
+- [YingMusic-Singer-Plus](https://github.com/ASLP-lab/YingMusic-Singer-Plus) - Controllable zero-shot singing voice synthesis and lyric-editing model with annotation-free melody guidance.
 - [YingMusic-SVC](https://github.com/GiantAILab/YingMusic-SVC) - Zero-shot singing voice conversion model designed for robust vocal timbre transfer in music production (`MIT`).
 
 ### Speech Synthesis and Voice Studios
 
+- [Bark](https://github.com/suno-ai/bark) - Transformer-based text-to-audio model capable of generating multilingual speech, singing, music, and non-verbal vocalizations (`MIT`).
+- [Coqui TTS (Idiap)](https://github.com/idiap/coqui-ai-TTS) - Community-maintained fork of Coqui TTS providing multilingual neural speech synthesis and zero-shot voice cloning via `XTTS-v2` (`MPL-2.0`).
+- [CosyVoice](https://github.com/QwenAudio/CosyVoice) - Multilingual large voice generation model supporting zero-shot cloning, cross-lingual synthesis, and low-latency streaming inference (`Apache-2.0`).
+- [Dia](https://github.com/nari-labs/dia) - Open-source dialogue and vocal generation model supporting multi-speaker turns and non-verbal expressions such as laughter and sighs (`Apache-2.0`).
 - [F5-TTS](https://github.com/SWivid/F5-TTS) - Flow-matching zero-shot text-to-speech and voice-cloning engine with CLI, Gradio UI, and multi-style speech synthesis (`MIT`).
 - [Fish Speech](https://github.com/fishaudio/fish-speech) - Open-source multilingual text-to-speech and zero-shot voice cloning framework with web UI and API server.
+- [IndexTTS](https://github.com/index-tts/index-tts) - Controllable zero-shot text-to-speech and expressive vocal synthesis system with emotion and duration control.
 - [Kokoro](https://github.com/hexgrad/kokoro) - Lightweight 82M-parameter neural text-to-speech engine delivering fast, natural local speech synthesis (`Apache-2.0`).
+- [Orpheus-TTS](https://github.com/canopyai/Orpheus-TTS) - Llama-based open-source expressive speech and vocal synthesis model supporting inline emotion and vocal cue tags (`Apache-2.0`).
 - [Voicebox](https://github.com/jamiepine/voicebox) - Open-source local AI voice studio supporting zero-shot voice cloning, dictation, and multi-engine speech synthesis (`MIT`).
+- [VoxCPM](https://github.com/OpenBMB/VoxCPM) - Tokenizer-free multilingual text-to-speech model for creative voice design and zero-shot voice cloning (`Apache-2.0`).
 
 ### AI Music and Audio Generation
 
@@ -181,6 +196,7 @@ _Neural singing voice synthesis, vocal conversion, speech synthesis, stem separa
 - [Basic Pitch](https://github.com/spotify/basic-pitch) - Lightweight neural audio-to-MIDI converter by Spotify supporting polyphonic transcription and pitch-bend detection (`Apache-2.0`).
 - [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) - Low-complexity Rust and Python deep-learning speech enhancement and noise suppression framework with a real-time `LADSPA` plugin.
 - [Demucs](https://github.com/facebookresearch/demucs) - Deep-learning music source separation framework splitting mixed audio into vocals, drums, bass, and other stems (archived; `MIT`).
+- [STARS](https://github.com/gwx314/STARS) - Unified PyTorch framework for singing voice transcription, forced alignment, and vocal style annotation (`MIT`).
 - [Ultimate Vocal Remover (UVR)](https://github.com/Anjok07/ultimatevocalremovergui) - Cross-platform open-source desktop GUI for isolating vocals, instrumentals, and multi-track stems using deep neural networks (`MDX-Net`, `VR`, `Demucs`).
 
 </details>
