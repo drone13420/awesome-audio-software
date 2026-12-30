@@ -303,6 +303,7 @@ _Books, tutorials, DSP references, and free sound-effect, sample, and stem libra
 - [99Sounds](https://99sounds.org/free-sound-effects/) - Free royalty-free sound effects, foley, and sample packs created by sound designers.
 - [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/) - Archive of 33,000+ real-world sound effects available for personal, educational, and research use under the RemArc license.
 - [ccMixter](https://dig.ccmixter.org/) - Creative Commons music remix community sharing acapellas, vocal stems, and instrument samples.
+- [Folksoundomy (Internet Archive)](https://archive.org/details/folksoundomy) - Volunteer-curated, collaboratively tagged Internet Archive collection of sounds, field recordings, music, and spoken-word audio.
 - [Free Music Archive](https://freemusicarchive.org/home) - Open archive of Creative Commons and royalty-free music tracks.
 - [Freesound](https://freesound.org/browse/) - Collaborative database of Creative Commons–licensed audio samples, field recordings, and sound effects.
 - [GameAudioGDC](https://sonniss.com/gameaudiogdc/) - Annual royalty-free, commercially usable sound-effects archive released by Sonniss for the Game Developers Conference.
