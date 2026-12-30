@@ -14,6 +14,7 @@ A collection of notable open-source and cross-platform audio software—spanning
 - [DJ and Live Performance](#dj-and-live-performance)
 - [DSP Libraries and Frameworks](#dsp-libraries-and-frameworks)
 - [CLI and Audio Utilities](#cli-and-audio-utilities)
+- [AI Audio, Voice, and Music Generation](#ai-audio-voice-and-music-generation)
 - [MCP and AI Agent Audio Tools](#mcp-and-ai-agent-audio-tools)
 - [Learning and Resources](#learning-and-resources)
 - [Communities](#communities)
@@ -55,6 +56,7 @@ _VST, LV2, CLAP, AU, and standalone audio processing plugins and plugin hosts._
 - [Airwindows](https://github.com/airwindows/airwindows) - `MIT`-licensed open-source collection of C++ studio DSP plugins and algorithms covering analog tape emulation, saturation, bitcrushing, dynamics, and ambient reverbs.
 - [ChowTapeModel](https://github.com/jatinchowdhury18/AnalogTapeModel) - Open-source physical-modeling analog tape emulation plugin and DSP engine featuring magnetic hysteresis saturation, wow and flutter, tape loss, and degradation (`GPL-3.0`).
 - [MODEP](https://blokas.io/modep/) - Virtual `LV2` audio-plugin host and pedalboard (`MOD-UI` / `MOD-HOST` emulator) for Linux and Raspberry Pi (see also [archived image builder](https://github.com/BlokasLabs/modep), `BSD-3-Clause`).
+- [Neural Amp Modeler (NAM)](https://github.com/sdatkinson/NeuralAmpModelerPlugin) - Open-source deep-learning guitar amplifier and pedal modeling plugin in `VST3`, `AU`, and standalone formats (`MIT`).
 - [NeuralPi](https://github.com/GuitarML/NeuralPi) - Real-time neural-network amplifier and audio effects emulator built for Linux and Raspberry Pi (`GPL-3.0`).
 - [pi-Stomp](https://github.com/TreeFallSound/pi-stomp) - Open-source Linux/Raspberry Pi multi-effects platform running 600+ `LV2` effects, Neural Amp Models (`NAM`), and synth plugins with web-based pedalboard routing (`AGPL-3.0`, [manual](https://treefallsound.github.io/pistomp-manual/home/)).
 
@@ -133,6 +135,31 @@ _Command-line converters, voice/speech engines, plugin hosts, routing tools, and
 - [Piper](https://github.com/rhasspy/piper) - Fast, local neural text-to-speech (`TTS`) engine suitable for offline voice synthesis and vocal sample generation on CPUs and ARM boards (archived; `MIT`).
 - [PipeWire](https://pipewire.org/) - Modern Linux low-latency multimedia server providing drop-in `JACK`, `PulseAudio`, and `ALSA` compatibility with graph-based routing.
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - High-efficiency C/C++ port of OpenAI's Whisper speech-to-text model for local audio transcription and timing alignment (`MIT`).
+
+</details>
+
+<details open>
+<summary><h2 id="ai-audio-voice-and-music-generation">AI Audio, Voice, and Music Generation</h2></summary>
+
+_Neural voice conversion, cloning, text-to-speech, stem separation, denoising, audio-to-MIDI, and AI music generation tools._
+
+- [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5) - Open-source local music generation foundation model supporting full songs with lyrics and cross-platform GPU acceleration (`CUDA`, `ROCm`, `Apple Silicon`, `Intel`; `MIT`).
+- [Applio](https://github.com/IAHispano/Applio) - Modern open-source voice conversion and training platform built around `RVC` with a web UI, plugin system, and TTS integration (`MIT`).
+- [audio-separator](https://github.com/nomadkaraoke/python-audio-separator) - CLI tool and Python package for vocal and instrument stem separation using `UVR`, `MDX-Net`, `Roformer`, and `Demucs` models (`MIT`).
+- [AudioCraft](https://github.com/facebookresearch/audiocraft) - Meta's PyTorch library for deep-learning audio generation and compression, featuring `MusicGen`, `AudioGen`, and `EnCodec` (`MIT`).
+- [Basic Pitch](https://github.com/spotify/basic-pitch) - Lightweight neural audio-to-MIDI converter by Spotify supporting polyphonic transcription and pitch-bend detection (`Apache-2.0`).
+- [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) - Low-complexity Rust and Python deep-learning speech enhancement and noise suppression framework with a real-time `LADSPA` plugin.
+- [Demucs](https://github.com/facebookresearch/demucs) - Deep-learning music source separation framework splitting mixed audio into vocals, drums, bass, and other stems (archived; `MIT`).
+- [DiffRhythm](https://github.com/ASLP-lab/DiffRhythm) - Fast end-to-end latent-diffusion model for generating full-length songs with vocals and accompaniment (`Apache-2.0`).
+- [F5-TTS](https://github.com/SWivid/F5-TTS) - Flow-matching zero-shot text-to-speech and voice-cloning engine with CLI, Gradio UI, and multi-style speech synthesis (`MIT`).
+- [Fish Speech](https://github.com/fishaudio/fish-speech) - Open-source multilingual text-to-speech and zero-shot voice cloning framework with web UI and API server.
+- [Kokoro](https://github.com/hexgrad/kokoro) - Lightweight 82M-parameter neural text-to-speech engine delivering fast, natural local speech synthesis (`Apache-2.0`).
+- [Realtime Voice Changer (w-okada)](https://github.com/w-okada/voice-changer) - Cross-platform real-time AI voice changer supporting `RVC` and other neural voice conversion models with low-latency audio routing.
+- [RVC (Retrieval-based Voice Conversion)](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) - Open-source VITS-based voice conversion WebUI and training framework capable of training custom singing and speaking voice models from under 10 minutes of audio (`MIT`).
+- [Stable Audio Tools](https://github.com/Stability-AI/stable-audio-tools) - Open-source generative audio toolkit and inference/training framework powering `Stable Audio Open` for text-to-audio and sound design (`MIT`).
+- [Ultimate Vocal Remover (UVR)](https://github.com/Anjok07/ultimatevocalremovergui) - Cross-platform open-source desktop GUI for isolating vocals, instrumentals, and multi-track stems using deep neural networks (`MDX-Net`, `VR`, `Demucs`).
+- [Voicebox](https://github.com/jamiepine/voicebox) - Open-source local AI voice studio supporting zero-shot voice cloning, dictation, and multi-engine speech synthesis (`MIT`).
+- [YuE](https://github.com/multimodal-art-projection/YuE) - Open full-song music generation model supporting lyrics-to-song synthesis, zero-shot covers, and multi-genre arrangement (`Apache-2.0`).
 
 </details>
 
