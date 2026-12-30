@@ -54,6 +54,7 @@ _Software synthesizers, samplers, drum machines, grooveboxes, and virtual instru
 - [Hydrogen](https://github.com/hydrogen-music/hydrogen) - Open-source pattern-based drum machine and sampler for Linux, macOS, and Windows (`GPL-2.0`).
 - [Image-In](https://github.com/odoare/Image-In) - Polyphonic wave-terrain synthesizer plugin (`VST3`, `CLAP`, `AU`) that generates audio by scanning PNG and JPEG images (`LGPL-3.0`).
 - [JC303](https://github.com/midilab/jc303) - Open-source Roland TB-303 acid bassline synthesizer with built-in 16-step sequencer and neural overdrive (`VST2`/`VST3`, `LV2`, `CLAP`, `AU`; `GPL-3.0`).
+- [jsfxr](https://github.com/chr15m/jsfxr) - Open-source browser-based procedural sound-effect synthesizer for retro, UI, and game SFX (`Unlicense`; [web app](https://sfxr.me/)).
 - [MechanOdd](https://github.com/odoare/Mechanodd) - Polyphonic physical-modeling synthesizer exciting simulated mechanical resonators (strings, plates, membranes, and beams) with a feedback matrix and FX (`VST3`, `CLAP`, `AU`; `AGPL-3.0`).
 - [MiniDexed](https://github.com/probonopd/MiniDexed) - Bare-metal Raspberry Pi 8-instance DX7 FM synthesizer (`TX816`/`TX802`-style) running without an operating system (`GPL-3.0`).
 - [Monique](https://github.com/surge-synthesizer/monique-monosynth) - Continuous-morphing monophonic bass and lead synthesizer maintained by the Surge Synth Team (`CLAP`, `VST3`, `AU`, `LV2`, standalone; `GPL-3.0`/`MIT`).
@@ -246,6 +247,8 @@ _Neural singing voice synthesis, vocal conversion, speech synthesis, stem separa
 - [Amphion](https://github.com/open-mmlab/Amphion) - Open-source PyTorch toolkit for audio, music, and speech generation featuring singing voice conversion (`SVC`), singing voice synthesis (`SVS`), zero-shot TTS, and neural vocoders (`MIT`).
 - [AudioCraft](https://github.com/facebookresearch/audiocraft) - Meta's PyTorch library for deep-learning audio generation and compression, featuring `MusicGen`, `AudioGen`, and `EnCodec` (`MIT`).
 - [DiffRhythm](https://github.com/ASLP-lab/DiffRhythm) - Fast end-to-end latent-diffusion model for generating full-length songs with vocals and accompaniment (`Apache-2.0`).
+- [HunyuanVideo-Foley](https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley) - Open-source multimodal text-and-video-to-audio framework synthesizing 48 kHz foley synchronized with video motion.
+- [MMAudio](https://github.com/hkchengrex/MMAudio) - Open-source multimodal video-to-audio and text-to-audio synthesis model generating frame-synchronized foley and ambient sound (`MIT`).
 - [Stable Audio Tools](https://github.com/Stability-AI/stable-audio-tools) - Open-source generative audio toolkit and inference/training framework powering `Stable Audio Open` for text-to-audio and sound design (`MIT`).
 - [YuE](https://github.com/multimodal-art-projection/YuE) - Open full-song music generation model supporting lyrics-to-song synthesis, zero-shot covers, and multi-genre arrangement (`Apache-2.0`).
 
@@ -285,14 +288,28 @@ _Model Context Protocol (MCP) servers, headless DAWs, and agent-controllable DSP
 <details open>
 <summary><h2 id="learning-and-resources">Learning and Resources</h2></summary>
 
-_Books, tutorials, papers, and references on audio programming and sound design._
+_Books, tutorials, DSP references, and free sound-effect, sample, and stem libraries._
+
+### Books, DSP Guides, and References
 
 - [DSP Guide](https://www.dspguide.com/) - Complete free online edition of *The Scientist and Engineer's Guide to Digital Signal Processing* covering convolution, FFTs, digital filters, and audio signal processing.
-- [Internet Archive Stems](https://archive.org/details/stems) - Free collection of studio multitracks and isolated audio stems for mixing, mastering, remixing, and audio-processing practice.
 - [Introduction to Digital Filters](https://www.dsprelated.com/freebooks/filters/) - Free online textbook by Julius O. Smith III (Stanford CCRMA) covering digital filter theory and audio applications.
 - [MusicDSP.org](https://www.musicdsp.org/) - Community archive of open-source audio DSP algorithms, oscillators, filters, effects, and synthesis snippets.
 - [Physical Audio Signal Processing](https://www.dsprelated.com/freebooks/pasp/) - Free online textbook by Julius O. Smith III on digital waveguide synthesis, virtual musical instruments, and acoustic modeling.
 - [Web Audio API (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) - Comprehensive reference and guides for building browser-based synthesizers, sequencers, and DAWs with `AudioWorklet`.
+
+### Sound Effects, Samples, and Stems
+
+- [99Sounds](https://99sounds.org/free-sound-effects/) - Free royalty-free sound effects, foley, and sample packs created by sound designers.
+- [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/) - Archive of 33,000+ real-world sound effects available for personal, educational, and research use under the RemArc license.
+- [ccMixter](https://dig.ccmixter.org/) - Creative Commons music remix community sharing acapellas, vocal stems, and instrument samples.
+- [Free Music Archive](https://freemusicarchive.org/home) - Open archive of Creative Commons and royalty-free music tracks.
+- [Freesound](https://freesound.org/browse/) - Collaborative database of Creative Commons–licensed audio samples, field recordings, and sound effects.
+- [GameAudioGDC](https://sonniss.com/gameaudiogdc/) - Annual royalty-free, commercially usable sound-effects archive released by Sonniss for the Game Developers Conference.
+- [Internet Archive Stems](https://archive.org/details/stems) - Free collection of studio multitracks and isolated audio stems for mixing, mastering, remixing, and audio-processing practice.
+- [Kenney Audio](https://kenney.nl/assets/category:Audio) - `CC0` game, UI, and interface sound-effect packs ready for music, games, and interactive audio.
+- [Musopen](https://musopen.org/music/) - Public-domain and Creative Commons library of classical music recordings and sheet music.
+- [OpenGameArt Sound](https://opengameart.org/art-search-advanced?field_art_type_tid%5B%5D=13) - Community-curated repository of open-licensed sound effects and audio assets.
 
 </details>
 
