@@ -51,6 +51,8 @@ _Software synthesizers, samplers, drum machines, grooveboxes, and virtual instru
 
 _VST, LV2, CLAP, AU, and standalone audio processing plugins and plugin hosts._
 
+- [Airwindows](https://github.com/airwindows/airwindows) - `MIT`-licensed open-source collection of C++ studio DSP plugins and algorithms covering analog tape emulation, saturation, bitcrushing, dynamics, and ambient reverbs.
+- [ChowTapeModel](https://github.com/jatinchowdhury18/AnalogTapeModel) - Open-source physical-modeling analog tape emulation plugin and DSP engine featuring magnetic hysteresis saturation, wow and flutter, tape loss, and degradation (`GPL-3.0`).
 - [MODEP](https://blokas.io/modep/) - Virtual `LV2` audio-plugin host and pedalboard (`MOD-UI` / `MOD-HOST` emulator) for Linux and Raspberry Pi (see also [archived image builder](https://github.com/BlokasLabs/modep), `BSD-3-Clause`).
 - [NeuralPi](https://github.com/GuitarML/NeuralPi) - Real-time neural-network amplifier and audio effects emulator built for Linux and Raspberry Pi (`GPL-3.0`).
 - [pi-Stomp](https://github.com/TreeFallSound/pi-stomp) - Open-source Linux/Raspberry Pi multi-effects platform running 600+ `LV2` effects, Neural Amp Models (`NAM`), and synth plugins with web-based pedalboard routing (`AGPL-3.0`, [manual](https://treefallsound.github.io/pistomp-manual/home/)).
@@ -93,6 +95,8 @@ _Waveform editors, spectral processors, restoration tools, and mastering suites.
 _Software for DJing, live looping, backing tracks, audio-reactive visuals, and stage performance._
 
 - [EYESY OS](https://github.com/critterandguitari/EYESY_OS) - Open-source Python/`Pygame` audio-reactive video synthesizer OS for live music visuals (see also community Pi port [EYESY_OS_for_RasPi](https://github.com/okyeron/EYESY_OS_for_RasPi)).
+- [Magnéto](https://github.com/filliformes/magneto-move) - `MIT`-licensed C++ stereo cassette and tape looper/recorder with declicked seams, varispeed, reverse, tape-stop, stutter/jump, wow and flutter, hiss, and saturation.
+- [SooperLooper](https://github.com/essej/sooperlooper) - Open-source live looping sampler supporting sound-on-sound, replace, undo, rate/reverse manipulation, `JACK` audio, and full `OSC` remote control.
 
 </details>
 
@@ -104,12 +108,14 @@ _SDKs, plugin frameworks, and real-time digital signal processing platforms for 
 - [Bela](https://github.com/BelaPlatform/Bela) - Ultra-low-latency embedded audio and sensor computing platform (core engine and browser IDE) supporting C++, Pure Data, SuperCollider, Faust, and Csound for real-time DSP and custom instruments.
 - [CLAP (CLever Audio Plugin)](https://github.com/free-audio/clap) - Modern, MIT-licensed audio plugin ABI supporting polyphonic modulation, thread pools, and extensible host-plugin communication.
 - [CPAL](https://github.com/RustAudio/cpal) - Low-level cross-platform Rust library for real-time audio I/O across `ALSA`, `JACK`, `CoreAudio`, `WASAPI`, and `WebAudio`.
+- [DaisySP](https://github.com/daisyaudio/DaisySP) - Open-source C++ audio DSP library powering the Electro-Smith Daisy platform, including oscillators, filters, loopers, reverbs, delays, and distortion modules (`MIT`).
 - [DawDreamer](https://github.com/DBraun/DawDreamer) - Python audio-processing framework built on `JUCE` supporting `VST`/`AU` plugins, `Faust` DSP, parameter automation, and headless offline DAW rendering.
 - [Faust](https://github.com/grame-cncm/faust) - Functional programming language for real-time audio DSP that compiles to C++, Rust, WebAssembly, `LV2`, `VST`, `CLAP`, `SuperCollider`, and `Pure Data`.
 - [Fundsp](https://github.com/SamiPerttu/fundsp) - Rust audio DSP and synthesis library for composable, zero-allocation real-time signal processing graphs.
 - [JUCE](https://github.com/juce-framework/JUCE) - Widely used C++ framework for building cross-platform DAWs, audio engines, and `VST3`/`AU`/`LV2` plugins.
 - [NIH-plug](https://github.com/robbert-vdh/nih-plug) - Rust audio plugin framework for building `VST3` and `CLAP` instruments and effects with minimal boilerplate.
 - [Pedalboard](https://github.com/spotify/pedalboard) - Fast Python library by Spotify for studio-quality audio processing, streaming I/O, and headless `VST3` and `Audio Unit` plugin hosting.
+- [Signalsmith DSP](https://github.com/Signalsmith-Audio/dsp) - Header-only C++ audio DSP library providing fractional delay lines, FFTs, filters, pitch shifting, and reverb building blocks (`MIT`).
 - [Tracktion Engine](https://github.com/Tracktion/tracktion_engine) - Open-source C++ DAW engine built on `JUCE` providing timelines, tracks, clips, MIDI, automation, and plugin hosting for custom DAWs.
 
 </details>
