@@ -43,6 +43,7 @@ _Software synthesizers, samplers, drum machines, grooveboxes, and virtual instru
 
 - [ADLplug](https://github.com/jpcima/ADLplug) - Open-source FM chip synthesizers emulating Yamaha OPL3 (`ADLplug`) and OPN2 (`OPNplug`) in `VST`, `LV2`, and standalone formats (`BSL-1.0`).
 - [amsynth](https://github.com/amsynth/amsynth) - Classic open-source analog-modeling subtractive synthesizer for Linux supporting `LV2`, `VST2`, `DSSI`, and standalone modes (`GPL-2.0`).
+- [Canvas](https://github.com/nhthn/canvas) - Open-source cross-platform visual additive and spectrogram synthesizer inspired by `MetaSynth` and `Virtual ANS`, turning painted images into 239-oscillator stereo audio (`Apache-2.0`).
 - [Cardinal](https://github.com/DISTRHO/Cardinal) - Open-source virtual modular synthesizer plugin (`VST2`/`VST3`, `CLAP`, `LV2`, `AU`, `JACK`) based on `VCV Rack` with 1,000+ bundled modules (`GPL-3.0`).
 - [ChowKick](https://github.com/Chowdhury-DSP/ChowKick) - Physical-modeling kick drum synthesizer inspired by classic analog drum-machine circuits (`VST3`, `AU`, `LV2`, `CLAP`; `BSD-3-Clause`).
 - [Dexed](https://github.com/asb2m10/dexed) - Multi-platform 6-operator FM synthesizer closely modeled on the Yamaha DX7 (`VST3`, `AU`, `CLAP`, `LV2`, standalone; `GPL-3.0`).
@@ -51,6 +52,7 @@ _Software synthesizers, samplers, drum machines, grooveboxes, and virtual instru
 - [Geonkick](https://github.com/quamplex/geonkick) - Open-source percussive synthesizer for designing kicks, snares, claps, hi-hats, and sound effects (`LV2`, `VST3`, standalone; `GPL-3.0`).
 - [Helm](https://github.com/mtytel/helm) - Cross-platform polyphonic subtractive synthesizer with visual modulation routing (archived; `GPL-3.0`).
 - [Hydrogen](https://github.com/hydrogen-music/hydrogen) - Open-source pattern-based drum machine and sampler for Linux, macOS, and Windows (`GPL-2.0`).
+- [Image-In](https://github.com/odoare/Image-In) - Polyphonic wave-terrain synthesizer plugin (`VST3`, `CLAP`, `AU`) that generates audio by scanning PNG and JPEG images (`LGPL-3.0`).
 - [JC303](https://github.com/midilab/jc303) - Open-source Roland TB-303 acid bassline synthesizer with built-in 16-step sequencer and neural overdrive (`VST2`/`VST3`, `LV2`, `CLAP`, `AU`; `GPL-3.0`).
 - [MechanOdd](https://github.com/odoare/Mechanodd) - Polyphonic physical-modeling synthesizer exciting simulated mechanical resonators (strings, plates, membranes, and beams) with a feedback matrix and FX (`VST3`, `CLAP`, `AU`; `AGPL-3.0`).
 - [MiniDexed](https://github.com/probonopd/MiniDexed) - Bare-metal Raspberry Pi 8-instance DX7 FM synthesizer (`TX816`/`TX802`-style) running without an operating system (`GPL-3.0`).
@@ -62,6 +64,7 @@ _Software synthesizers, samplers, drum machines, grooveboxes, and virtual instru
 - [plugdata](https://github.com/plugdata-team/plugdata) - Cross-platform visual patching environment and instrument/FX plugin (`VST3`, `CLAP`, `LV2`, `AU`, standalone) powered by `Pure Data` (`GPL-3.0`).
 - [Resonarium](https://github.com/gabrielsoule/resonarium) - Expressive semi-modular coupled-string waveguide physical-modeling synthesizer (`GPL-3.0`).
 - [RipplerX](https://github.com/tiagolr/ripplerx) - Physically modeled acoustic and modal synthesizer (`VST3`, `AU`, `LV2`) for bells, mallets, strings, and bowed textures (`GPL-3.0`).
+- [Samplebrain](https://gitlab.com/then-try-this/samplebrain) - Open-source sample-mashing and concatenative synthesis engine co-designed by Aphex Twin and Then Try This, chopping samples into interconnected "brain" blocks to reconstruct target audio in real time (`GPL-3.0`).
 - [setBfree](https://github.com/pantherb/setBfree) - Open-source DSP tonewheel organ (Hammond B3) and Leslie rotary speaker emulator (`LV2`, `JACK`, standalone; `GPL-2.0`).
 - [sfizz](https://github.com/sfztools/sfizz) - Open-source `SFZ` sample-playback engine and `LV2`/`VST3`/`AU`/`JACK` virtual instrument library (`BSD-2-Clause`).
 - [Shortcircuit XT](https://github.com/surge-synthesizer/shortcircuit-xt) - Open-source multi-sample instrument and creative sampler by the Surge Synth Team (`CLAP`, `VST3`, `AU`; `MIT`).
@@ -118,10 +121,15 @@ _Languages, scriptable sound engines, and trackers for programmatic music genera
 
 - [ChucK](https://github.com/ccrma/chuck) - Strongly-timed, concurrent audio programming language for real-time synthesis, algorithmic composition, and live coding.
 - [Csound](https://github.com/csound/csound) - Programmable sound and music computing system with CLI, C, and Python APIs, hundreds of DSP opcodes, and headless offline rendering.
+- [Furnace](https://github.com/tildearrow/furnace) - Cross-platform open-source multi-system chiptune and FM tracker supporting 60+ classic sound chips (`YM2612`, `OPL`, `SID`, `NES`, `Game Boy`, and more).
+- [MilkyTracker](https://github.com/milkytracker/MilkyTracker) - Cross-platform open-source Fasttracker II-compatible sample tracker for composing `.MOD` and `.XM` modules.
 - [monome norns](https://github.com/monome/norns) - Open-source Linux/Raspberry Pi sound computer running `Lua` and `SuperCollider` scripts as programmable synthesizers, loopers, sequencers, and field-processing instruments (`GPL-3.0`).
+- [OpenMPT](https://github.com/OpenMPT/openmpt) - Open-source tracker DAW supporting `VST` plugins, sample slicing, and `.IT`/`.XM`/`.S3M`/`.MOD` editing (`BSD-3-Clause`).
 - [ORCA](https://github.com/hundredrabbits/Orca) - Esoteric two-dimensional live-coding sequencer that generates and routes `MIDI`, `OSC`, and `UDP` events in real time.
 - [Pure Data (Pd)](https://github.com/pure-data/pure-data) - Open-source visual dataflow audio programming language with headless CLI execution (`pd -nogui`), `OSC`, and the embeddable `libpd` engine.
+- [Schism Tracker](https://github.com/schismtracker/schismtracker) - Cross-platform open-source reimplementation of Impulse Tracker for rapid sample-based breakbeat and electronic composition (`GPL-2.0`).
 - [Sonic Pi](https://github.com/sonic-pi-net/sonic-pi) - Ruby-based live-coding synthesizer and sequencer backed by `SuperCollider` with `OSC` and `MIDI` control.
+- [Stochas](https://github.com/surge-synthesizer/stochas) - Open-source probabilistic polyrhythmic MIDI step sequencer plugin (`VST3`, `AU`, `CLAP`) by the Surge Synth Team (`GPL-3.0`).
 - [Strudel](https://codeberg.org/uzu/strudel) - JavaScript and Web Audio port of `TidalCycles` for browser-based algorithmic pattern composition and live coding ([REPL](https://strudel.cc/)).
 - [SuperCollider](https://github.com/supercollider/supercollider) - Real-time audio synthesis server (`scsynth`/`supernova`) controllable over `OSC` and paired with `sclang`, well suited as a headless backend for agent-driven music generation.
 - [TidalCycles](https://tidalcycles.org/) - Functional live-coding pattern language driving `SuperDirt` and `SuperCollider` over `OSC`.
@@ -163,8 +171,10 @@ _SDKs, plugin frameworks, and real-time digital signal processing platforms for 
 - [DaisySP](https://github.com/daisyaudio/DaisySP) - Open-source C++ audio DSP library powering the Electro-Smith Daisy platform, including oscillators, filters, loopers, reverbs, delays, and distortion modules (`MIT`).
 - [DawDreamer](https://github.com/DBraun/DawDreamer) - Python audio-processing framework built on `JUCE` supporting `VST`/`AU` plugins, `Faust` DSP, parameter automation, and headless offline DAW rendering.
 - [Faust](https://github.com/grame-cncm/faust) - Functional programming language for real-time audio DSP that compiles to C++, Rust, WebAssembly, `LV2`, `VST`, `CLAP`, `SuperCollider`, and `Pure Data`.
+- [FluCoMa](https://github.com/flucoma/flucoma-core) - Fluid Corpus Manipulation toolkit for concatenative synthesis, spectral decomposition, and timbre-based sample mashing across `SuperCollider`, `Pure Data`, `Max`, and CLI (`BSD-3-Clause`).
 - [Fundsp](https://github.com/SamiPerttu/fundsp) - Rust audio DSP and synthesis library for composable, zero-allocation real-time signal processing graphs.
 - [JUCE](https://github.com/juce-framework/JUCE) - Widely used C++ framework for building cross-platform DAWs, audio engines, and `VST3`/`AU`/`LV2` plugins.
+- [MTS-ESP](https://github.com/ODDSound/MTS-ESP) - Open-source C/C++ microtuning library developed by ODDSound in collaboration with Aphex Twin for dynamic real-time microtonal tuning across DAWs and plugins (`0BSD`).
 - [Mutable Instruments (eurorack)](https://github.com/pichenettes/eurorack) - Open-source C++ DSP firmware and schematics for Mutable Instruments Eurorack synthesizer and effects modules (`Braids`, `Plaits`, `Rings`, `Clouds`, `Elements`, and more).
 - [NIH-plug](https://github.com/robbert-vdh/nih-plug) - Rust audio plugin framework for building `VST3` and `CLAP` instruments and effects with minimal boilerplate.
 - [Pedalboard](https://github.com/spotify/pedalboard) - Fast Python library by Spotify for studio-quality audio processing, streaming I/O, and headless `VST3` and `Audio Unit` plugin hosting.
