@@ -41,22 +41,34 @@ _Full-featured environments for recording, arranging, mixing, and producing musi
 
 _Software synthesizers, samplers, drum machines, grooveboxes, and virtual instruments._
 
+- [ADLplug](https://github.com/jpcima/ADLplug) - Open-source FM chip synthesizers emulating Yamaha OPL3 (`ADLplug`) and OPN2 (`OPNplug`) in `VST`, `LV2`, and standalone formats (`BSL-1.0`).
 - [amsynth](https://github.com/amsynth/amsynth) - Classic open-source analog-modeling subtractive synthesizer for Linux supporting `LV2`, `VST2`, `DSSI`, and standalone modes (`GPL-2.0`).
 - [Cardinal](https://github.com/DISTRHO/Cardinal) - Open-source virtual modular synthesizer plugin (`VST2`/`VST3`, `CLAP`, `LV2`, `AU`, `JACK`) based on `VCV Rack` with 1,000+ bundled modules (`GPL-3.0`).
 - [ChowKick](https://github.com/Chowdhury-DSP/ChowKick) - Physical-modeling kick drum synthesizer inspired by classic analog drum-machine circuits (`VST3`, `AU`, `LV2`, `CLAP`; `BSD-3-Clause`).
 - [Dexed](https://github.com/asb2m10/dexed) - Multi-platform 6-operator FM synthesizer closely modeled on the Yamaha DX7 (`VST3`, `AU`, `CLAP`, `LV2`, standalone; `GPL-3.0`).
+- [Dussek](https://github.com/ccoors/dussek) - Physically modeled piano, harpsichord, harp, and percussion instrument built with a Rust DSP engine (`LV2`, `CLAP`, `VST3`, standalone; `AGPL-3.0`).
+- [Gearmulator](https://github.com/dsp56300/gearmulator) - Low-level DSP56300 IC emulator running classic 1990s/2000s virtual analog synth firmware (Access Virus, Waldorf MicroQ/Microwave II, Nord Lead 2X) in `VST2`/`VST3`, `CLAP`, `AU`, and `LV2` (`GPL-3.0`).
 - [Geonkick](https://github.com/quamplex/geonkick) - Open-source percussive synthesizer for designing kicks, snares, claps, hi-hats, and sound effects (`LV2`, `VST3`, standalone; `GPL-3.0`).
 - [Helm](https://github.com/mtytel/helm) - Cross-platform polyphonic subtractive synthesizer with visual modulation routing (archived; `GPL-3.0`).
 - [Hydrogen](https://github.com/hydrogen-music/hydrogen) - Open-source pattern-based drum machine and sampler for Linux, macOS, and Windows (`GPL-2.0`).
+- [JC303](https://github.com/midilab/jc303) - Open-source Roland TB-303 acid bassline synthesizer with built-in 16-step sequencer and neural overdrive (`VST2`/`VST3`, `LV2`, `CLAP`, `AU`; `GPL-3.0`).
+- [MechanOdd](https://github.com/odoare/Mechanodd) - Polyphonic physical-modeling synthesizer exciting simulated mechanical resonators (strings, plates, membranes, and beams) with a feedback matrix and FX (`VST3`, `CLAP`, `AU`; `AGPL-3.0`).
 - [MiniDexed](https://github.com/probonopd/MiniDexed) - Bare-metal Raspberry Pi 8-instance DX7 FM synthesizer (`TX816`/`TX802`-style) running without an operating system (`GPL-3.0`).
+- [Monique](https://github.com/surge-synthesizer/monique-monosynth) - Continuous-morphing monophonic bass and lead synthesizer maintained by the Surge Synth Team (`CLAP`, `VST3`, `AU`, `LV2`, standalone; `GPL-3.0`/`MIT`).
 - [OB-Xd](https://github.com/reales/OB-Xd) - Virtual analog synthesizer inspired by the Oberheim OB-X, OB-Xa, and OB-8 (`VST3`, `AU`, `LV2`).
+- [OB-Xf](https://github.com/surge-synthesizer/OB-Xf) - Modernized open-source continuation of `OB-Xd` by the Surge Synth Team inspired by the Oberheim OB-X (`CLAP`, `VST3`, `AU`, `LV2`; `GPL-3.0`).
 - [Odin 2](https://github.com/TheWaveWarden/odin2) - 24-voice polyphonic semi-modular synthesizer with analog-modeled filters, wavetable/FM/chiptune oscillators, and built-in FX (`VST3`, `AU`, `CLAP`, `LV2`).
 - [OTTO](https://github.com/OTTO-project/OTTO) - Open-source C++ sampler, sequencer, multi-engine synthesizer, and effects groovebox engine designed for compact embedded displays and rotary encoders (WIP / inactive).
 - [plugdata](https://github.com/plugdata-team/plugdata) - Cross-platform visual patching environment and instrument/FX plugin (`VST3`, `CLAP`, `LV2`, `AU`, standalone) powered by `Pure Data` (`GPL-3.0`).
+- [Resonarium](https://github.com/gabrielsoule/resonarium) - Expressive semi-modular coupled-string waveguide physical-modeling synthesizer (`GPL-3.0`).
+- [RipplerX](https://github.com/tiagolr/ripplerx) - Physically modeled acoustic and modal synthesizer (`VST3`, `AU`, `LV2`) for bells, mallets, strings, and bowed textures (`GPL-3.0`).
+- [setBfree](https://github.com/pantherb/setBfree) - Open-source DSP tonewheel organ (Hammond B3) and Leslie rotary speaker emulator (`LV2`, `JACK`, standalone; `GPL-2.0`).
 - [sfizz](https://github.com/sfztools/sfizz) - Open-source `SFZ` sample-playback engine and `LV2`/`VST3`/`AU`/`JACK` virtual instrument library (`BSD-2-Clause`).
 - [Shortcircuit XT](https://github.com/surge-synthesizer/shortcircuit-xt) - Open-source multi-sample instrument and creative sampler by the Surge Synth Team (`CLAP`, `VST3`, `AU`; `MIT`).
 - [Six Sines](https://github.com/baconpaul/six-sines) - Open-source 6-operator FM and additive synthesizer with flexible modulation routing (`CLAP`, `VST3`, `AU`, standalone; `MIT`).
+- [String Machine](https://github.com/jpcima/string-machine) - Digital model of classic 1970s analog string ensemble synthesizers (`LV2`, `VST`, `AU`; `BSL-1.0`).
 - [Surge XT](https://github.com/surge-synthesizer/surge) - Open-source hybrid synthesizer featuring wavetable, FM, classic, and modern oscillators, dual filters, FX, and microtuning (`CLAP`, `VST3`, `AU`, `LV2`, standalone; `GPL-3.0`).
+- [synthv1](https://github.com/rncbc/synthv1) - Old-school 4-oscillator polyphonic subtractive synthesizer with chorus, flanger, phaser, delay, and reverb (`LV2`, `JACK`; `GPL-2.0`).
 - [Vaporizer2](https://github.com/VASTDynamics/Vaporizer2) - Open-source hybrid wavetable, additive, subtractive, and sampler workstation plugin (`VST3`, `AU`, `AAX`, standalone; `GPL-3.0`).
 - [VCV Rack](https://github.com/VCVRack/Rack) - Cross-platform virtual Eurorack modular synthesizer studio and plugin ecosystem ([official site](https://vcvrack.com/)).
 - [Vital](https://github.com/mtytel/vital) - Open-source spectral-warping wavetable synthesizer with drag-and-drop modulation and custom wavetable editing (`VST3`, `AU`, `LV2`, standalone; `GPL-3.0`).
