@@ -14,6 +14,7 @@ A collection of notable open-source and cross-platform audio software—spanning
 - [DJ and Live Performance](#dj-and-live-performance)
 - [DSP Libraries and Frameworks](#dsp-libraries-and-frameworks)
 - [CLI and Audio Utilities](#cli-and-audio-utilities)
+- [MCP and AI Agent Audio Tools](#mcp-and-ai-agent-audio-tools)
 - [Learning and Resources](#learning-and-resources)
 - [Communities](#communities)
 - [Contributing](#contributing)
@@ -132,6 +133,28 @@ _Command-line converters, voice/speech engines, plugin hosts, routing tools, and
 - [Piper](https://github.com/rhasspy/piper) - Fast, local neural text-to-speech (`TTS`) engine suitable for offline voice synthesis and vocal sample generation on CPUs and ARM boards (archived; `MIT`).
 - [PipeWire](https://pipewire.org/) - Modern Linux low-latency multimedia server providing drop-in `JACK`, `PulseAudio`, and `ALSA` compatibility with graph-based routing.
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - High-efficiency C/C++ port of OpenAI's Whisper speech-to-text model for local audio transcription and timing alignment (`MIT`).
+
+</details>
+
+<details open>
+<summary><h2 id="mcp-and-ai-agent-audio-tools">MCP and AI Agent Audio Tools</h2></summary>
+
+_Model Context Protocol (MCP) servers, headless DAWs, and agent-controllable DSP engines for AI-assisted music creation._
+
+- [ableton-mcp-extended](https://github.com/uisato/ableton-mcp-extended) - Extended Ableton Live MCP server enabling AI assistants to inspect and control Live sessions, tracks, clips, and devices.
+- [ai-daw](https://github.com/heshengtao/ai-daw) - AI-native digital audio workstation designed around MCP and Agent Skills for programmatic song composition.
+- [faust-mcp](https://github.com/sletz/faust-mcp) - Faust LLM/MCP servers backed by `DawDreamer` for headless Python rendering or `node-web-audio-api` with Faust WebAssembly.
+- [faustbrowser-mcp](https://github.com/grame-cncm/faustbrowser-mcp) - Official GRAME browser-first MCP server for `Faust` DSP pairing a lightweight Python proxy with a Web Audio/WASM runtime.
+- [headless-daw](https://github.com/hackpro8000/headless-daw) - Lightweight Python headless DAW MCP server that composes tracks using free `SFZ` sample libraries and renders audio without a GUI.
+- [Infinite](https://github.com/n1m21n/Infinite) - Open-source node-based audiovisual workstation featuring a modular synth rack, looper, `VST3`/`AU` hosting, headless CLI mode, and a built-in MCP server.
+- [live-coding-music-mcp](https://github.com/williamzujkowski/live-coding-music-mcp) - MCP server providing 28 tools for `Strudel` live-coding pattern editing, audio analysis, and headed or headless `WAV` rendering.
+- [muser](https://github.com/muser-audio/muser) - Rust headless music-arrangement and production engine built for AI agents with `LV2`, `VST3`, `SFZ`, and MCP support.
+- [musmcp](https://github.com/erno-szabados/musmcp) - Stateless `Csound` MCP server for headless sample and audio synthesis.
+- [opendaw-mcp](https://pypi.org/project/opendaw-mcp/) - Comprehensive MCP server exposing 543 tools for headless, agent-native control of the browser-based `openDAW` engine.
+- [Pd-MCP-Server](https://github.com/nikmaniatis/Pd-MCP-Server) - MCP server for remote DSP control, patching, and parameter manipulation in `Pure Data`.
+- [reaper-mcp (bonfire-systems)](https://github.com/bonfire-systems/reaper-mcp) - REAPER DAW MCP server exposing 61 tools for project management, tracks, MIDI, FX, mixing, mastering, rendering, and audio analysis.
+- [Reaper-MCP (xDarkzx)](https://github.com/xDarkzx/Reaper-MCP) - Local REAPER MCP server with 181 production tools covering composition, genre-aware mixing/mastering profiles, and post-production QC.
+- [total-reaper-mcp](https://github.com/shiehn/total-reaper-mcp) - REAPER DAW MCP server targeting full `ReaScript` API coverage for deep programmatic control.
 
 </details>
 
