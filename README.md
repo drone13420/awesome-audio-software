@@ -82,15 +82,32 @@ _Software synthesizers, samplers, drum machines, grooveboxes, and virtual instru
 <details open>
 <summary><h2 id="audio-effects-and-plugins">Audio Effects and Plugins</h2></summary>
 
-_VST, LV2, CLAP, AU, and standalone audio processing plugins and plugin hosts._
+_VST, LV2, LADSPA, CLAP, AU, and standalone audio processing plugins and plugin hosts._
 
+- [AIDA-X](https://github.com/AidaDSP/AIDA-X) - Open-source AI-powered guitar amplifier and pedal model player (`LV2`, `VST3`, `CLAP`, `AU`; `GPL-3.0`).
 - [Airwindows](https://github.com/airwindows/airwindows) - `MIT`-licensed open-source collection of C++ studio DSP plugins and algorithms covering analog tape emulation, saturation, bitcrushing, dynamics, and ambient reverbs.
+- [BYOD](https://github.com/Chowdhury-DSP/BYOD) - Modular "Build Your Own Distortion" guitar and audio effects plugin with swappable drive, tone, and cabinet stages (`VST3`, `AU`, `LV2`, `CLAP`; `GPL-3.0`).
+- [ChowMatrix](https://github.com/Chowdhury-DSP/ChowMatrix) - Infinitely growable tree-structured modular delay effect with per-node feedback, filtering, and modulation (`VST3`, `AU`, `LV2`, `CLAP`; `BSD-3-Clause`).
 - [ChowTapeModel](https://github.com/jatinchowdhury18/AnalogTapeModel) - Open-source physical-modeling analog tape emulation plugin and DSP engine featuring magnetic hysteresis saturation, wow and flutter, tape loss, and degradation (`GPL-3.0`).
+- [DPF-Plugins](https://github.com/DISTRHO/DPF-Plugins) - Open-source collection of `LADSPA`, `LV2`, `VST2`/`VST3`, and `CLAP` audio effects and visualizers built with the DISTRHO Plugin Framework (including `MVerb`, `Kars`, and `Nekobi`).
+- [Dragonfly Reverb](https://github.com/michaelwillis/dragonfly-reverb) - Open-source concert hall, room, plate, and early-reflection algorithmic reverb suite (`LV2`, `VST2`/`VST3`, `CLAP`, `AU`; `GPL-3.0`).
+- [EasyEffects](https://github.com/wwmm/easyeffects) - System-wide `PipeWire` audio effects processor hosting `LSP`, `Calf`, `ZAM`, `MDA`, and `RNNoise` limiters, EQs, convolvers, and compressors (`GPL-3.0`).
+- [Guitarix](https://github.com/brummer10/guitarix) - Open-source Linux virtual guitar amplifier, cabinet simulator, and modular `LV2`/`LADSPA`/`JACK` rack effects suite.
 - [MODEP](https://blokas.io/modep/) - Virtual `LV2` audio-plugin host and pedalboard (`MOD-UI` / `MOD-HOST` emulator) for Linux and Raspberry Pi (see also [archived image builder](https://github.com/BlokasLabs/modep), `BSD-3-Clause`).
 - [Neural Amp Modeler (NAM)](https://github.com/sdatkinson/NeuralAmpModelerPlugin) - Open-source deep-learning guitar amplifier and pedal modeling plugin in `VST3`, `AU`, and standalone formats (`MIT`).
 - [NeuralPi](https://github.com/GuitarML/NeuralPi) - Real-time neural-network amplifier and audio effects emulator built for Linux and Raspberry Pi (`GPL-3.0`).
 - [Neutone SDK](https://github.com/Neutone/neutone_sdk) - Open-source PyTorch SDK for wrapping and running real-time neural audio and voice-processing models inside DAWs via the `Neutone` `VST3`/`AU` plugin (`LGPL-2.1`).
+- [Noise Repellent](https://github.com/lucianodato/noise-repellent) - Open-source broadband audio noise reduction plugin built with `JUCE` (`VST3`, `AU`, `LV2`).
 - [pi-Stomp](https://github.com/TreeFallSound/pi-stomp) - Open-source Linux/Raspberry Pi multi-effects platform running 600+ `LV2` effects, Neural Amp Models (`NAM`), and synth plugins with web-based pedalboard routing (`AGPL-3.0`, [manual](https://treefallsound.github.io/pistomp-manual/home/)).
+- [QDelay](https://github.com/tiagolr/qdelay) - Open-source modern dual, ping-pong, and tape delay plugin with ducking, pitch shifting, and modulation (`VST3`, `AU`, `LV2`, `CLAP`; `GPL-3.0`).
+- [Ratatouille.lv2](https://github.com/brummer10/Ratatouille.lv2) - Open-source neural amp/pedal model loader (`NAM`, `AIDA-X`, `RTNeural`) and dual IR convolver (`LV2`, `CLAP`, `VST2`; `BSD-3-Clause`).
+- [Rubber Band](https://github.com/breakfastquay/rubberband) - High-quality open-source audio time-stretching and pitch-shifting library, CLI, and `LADSPA`/`LV2` plugin (`GPL-2.0`).
+- [SWH Plugins](https://github.com/swh/ladspa) - Steve Harris's classic collection of 90+ `LADSPA` audio effects covering dynamics, EQs, filters, reverbs, ring modulators, and distortion (`GPL-2.0`; see also the `LV2` port [swh/lv2](https://github.com/swh/lv2), `GPL-3.0`).
+- [Wolf Shaper](https://github.com/wolf-plugins/wolf-shaper) - Open-source waveshaper distortion plugin with a spline-based graph editor (`LV2`, `VST`, `CLAP`, `JACK`; `GPL-3.0`).
+- [x42-autotune (fat1.lv2)](https://github.com/x42/fat1.lv2) - Real-time vocal auto-tuner and pitch-correction `LV2` plugin based on Fons Adriaensen's `AT1` (`GPL-2.0`).
+- [x42-plugins](https://github.com/x42/x42-plugins) - Comprehensive open-source `LV2` audio plugins suite by Robin Gareus including parametric EQs, convolution reverb, rotary speaker, meters, and tuners.
+- [ZamAudio (zam-plugins)](https://github.com/zamaudio/zam-plugins) - Open-source `LADSPA`, `LV2`, `VST`, `CLAP`, and `JACK` studio audio effects suite including compressors, EQs, tube saturators, and maximizers (`GPL-2.0`).
+- [ZL Equalizer](https://github.com/ZL-Audio/ZLEqualizer) - Open-source 16-band dynamic parametric equalizer plugin with spectrum analyzer and flexible routing (`VST3`, `AU`, `LV2`, `CLAP`; `AGPL-3.0`).
 
 </details>
 
