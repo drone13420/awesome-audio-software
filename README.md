@@ -41,9 +41,28 @@ _Full-featured environments for recording, arranging, mixing, and producing musi
 
 _Software synthesizers, samplers, drum machines, grooveboxes, and virtual instruments._
 
+- [amsynth](https://github.com/amsynth/amsynth) - Classic open-source analog-modeling subtractive synthesizer for Linux supporting `LV2`, `VST2`, `DSSI`, and standalone modes (`GPL-2.0`).
+- [Cardinal](https://github.com/DISTRHO/Cardinal) - Open-source virtual modular synthesizer plugin (`VST2`/`VST3`, `CLAP`, `LV2`, `AU`, `JACK`) based on `VCV Rack` with 1,000+ bundled modules (`GPL-3.0`).
+- [ChowKick](https://github.com/Chowdhury-DSP/ChowKick) - Physical-modeling kick drum synthesizer inspired by classic analog drum-machine circuits (`VST3`, `AU`, `LV2`, `CLAP`; `BSD-3-Clause`).
+- [Dexed](https://github.com/asb2m10/dexed) - Multi-platform 6-operator FM synthesizer closely modeled on the Yamaha DX7 (`VST3`, `AU`, `CLAP`, `LV2`, standalone; `GPL-3.0`).
+- [Geonkick](https://github.com/quamplex/geonkick) - Open-source percussive synthesizer for designing kicks, snares, claps, hi-hats, and sound effects (`LV2`, `VST3`, standalone; `GPL-3.0`).
+- [Helm](https://github.com/mtytel/helm) - Cross-platform polyphonic subtractive synthesizer with visual modulation routing (archived; `GPL-3.0`).
+- [Hydrogen](https://github.com/hydrogen-music/hydrogen) - Open-source pattern-based drum machine and sampler for Linux, macOS, and Windows (`GPL-2.0`).
+- [MiniDexed](https://github.com/probonopd/MiniDexed) - Bare-metal Raspberry Pi 8-instance DX7 FM synthesizer (`TX816`/`TX802`-style) running without an operating system (`GPL-3.0`).
+- [OB-Xd](https://github.com/reales/OB-Xd) - Virtual analog synthesizer inspired by the Oberheim OB-X, OB-Xa, and OB-8 (`VST3`, `AU`, `LV2`).
+- [Odin 2](https://github.com/TheWaveWarden/odin2) - 24-voice polyphonic semi-modular synthesizer with analog-modeled filters, wavetable/FM/chiptune oscillators, and built-in FX (`VST3`, `AU`, `CLAP`, `LV2`).
 - [OTTO](https://github.com/OTTO-project/OTTO) - Open-source C++ sampler, sequencer, multi-engine synthesizer, and effects groovebox engine designed for compact embedded displays and rotary encoders (WIP / inactive).
+- [plugdata](https://github.com/plugdata-team/plugdata) - Cross-platform visual patching environment and instrument/FX plugin (`VST3`, `CLAP`, `LV2`, `AU`, standalone) powered by `Pure Data` (`GPL-3.0`).
+- [sfizz](https://github.com/sfztools/sfizz) - Open-source `SFZ` sample-playback engine and `LV2`/`VST3`/`AU`/`JACK` virtual instrument library (`BSD-2-Clause`).
+- [Shortcircuit XT](https://github.com/surge-synthesizer/shortcircuit-xt) - Open-source multi-sample instrument and creative sampler by the Surge Synth Team (`CLAP`, `VST3`, `AU`; `MIT`).
+- [Six Sines](https://github.com/baconpaul/six-sines) - Open-source 6-operator FM and additive synthesizer with flexible modulation routing (`CLAP`, `VST3`, `AU`, standalone; `MIT`).
+- [Surge XT](https://github.com/surge-synthesizer/surge) - Open-source hybrid synthesizer featuring wavetable, FM, classic, and modern oscillators, dual filters, FX, and microtuning (`CLAP`, `VST3`, `AU`, `LV2`, standalone; `GPL-3.0`).
+- [Vaporizer2](https://github.com/VASTDynamics/Vaporizer2) - Open-source hybrid wavetable, additive, subtractive, and sampler workstation plugin (`VST3`, `AU`, `AAX`, standalone; `GPL-3.0`).
 - [VCV Rack](https://github.com/VCVRack/Rack) - Cross-platform virtual Eurorack modular synthesizer studio and plugin ecosystem ([official site](https://vcvrack.com/)).
+- [Vital](https://github.com/mtytel/vital) - Open-source spectral-warping wavetable synthesizer with drag-and-drop modulation and custom wavetable editing (`VST3`, `AU`, `LV2`, standalone; `GPL-3.0`).
+- [Yoshimi](https://github.com/Yoshimi/yoshimi) - Actively maintained Linux software synthesizer forked from `ZynAddSubFX` with microtonality and `LV2`/`JACK` support.
 - [zicBox](https://github.com/apiel/zicBox) - Open-source Linux/Raspberry Pi groovebox and portable modular synthesizer and sequencer engine with touchscreen and encoder UI (`GPL-3.0`).
+- [ZynAddSubFX](https://github.com/zynaddsubfx/zynaddsubfx) - Classic open-source additive, subtractive, and `PADsynth` software synthesizer (`LV2`, `VST`, `JACK`; `GPL-2.0`).
 - [Zynthian](https://github.com/zynthian/zynthian-sys) - Open-source Linux/Raspberry Pi multi-engine synthesizer, sampler, sequencer, and multi-effects platform with MIDI and audio I/O (`GPL-3.0`).
 
 </details>
@@ -117,6 +136,7 @@ _SDKs, plugin frameworks, and real-time digital signal processing platforms for 
 - [Faust](https://github.com/grame-cncm/faust) - Functional programming language for real-time audio DSP that compiles to C++, Rust, WebAssembly, `LV2`, `VST`, `CLAP`, `SuperCollider`, and `Pure Data`.
 - [Fundsp](https://github.com/SamiPerttu/fundsp) - Rust audio DSP and synthesis library for composable, zero-allocation real-time signal processing graphs.
 - [JUCE](https://github.com/juce-framework/JUCE) - Widely used C++ framework for building cross-platform DAWs, audio engines, and `VST3`/`AU`/`LV2` plugins.
+- [Mutable Instruments (eurorack)](https://github.com/pichenettes/eurorack) - Open-source C++ DSP firmware and schematics for Mutable Instruments Eurorack synthesizer and effects modules (`Braids`, `Plaits`, `Rings`, `Clouds`, `Elements`, and more).
 - [NIH-plug](https://github.com/robbert-vdh/nih-plug) - Rust audio plugin framework for building `VST3` and `CLAP` instruments and effects with minimal boilerplate.
 - [Pedalboard](https://github.com/spotify/pedalboard) - Fast Python library by Spotify for studio-quality audio processing, streaming I/O, and headless `VST3` and `Audio Unit` plugin hosting.
 - [Signalsmith DSP](https://github.com/Signalsmith-Audio/dsp) - Header-only C++ audio DSP library providing fractional delay lines, FFTs, filters, pitch shifting, and reverb building blocks (`MIT`).
