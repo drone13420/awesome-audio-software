@@ -24,9 +24,13 @@ A collection of notable open-source and cross-platform audio software—spanning
 
 _Full-featured environments for recording, arranging, mixing, and producing music._
 
-<!-- Add entries in alphabetical order:
-- [Name](https://url) - Concise description ending with a period.
--->
+- [Ardour](https://github.com/Ardour/ardour) - Cross-platform open-source DAW for recording, editing, and mixing with `Lua` scripting, `OSC` control, and `JACK`/`PipeWire`/`LV2`/`VST3` support.
+- [Bespoke Synth](https://github.com/BespokeSynth/BespokeSynth) - Modular node-based DAW and live-coding environment with built-in Python scripting, `OSC`, and `VST`/`LV2` hosting.
+- [LMMS](https://github.com/LMMS/lmms) - Cross-platform open-source DAW and beatmaker featuring built-in synthesizers, piano roll, sample tracks, and MIDI sequencing.
+- [MuseScore Studio](https://github.com/musescore/MuseScore) - Open-source music notation and playback studio with CLI export to `WAV`, `MP3`, `MIDI`, and `MusicXML`.
+- [Qtractor](https://github.com/rncbc/qtractor) - Lightweight Qt-based Linux multi-track audio and MIDI sequencer supporting `JACK`, `LV2`, `VST3`, and `CLAP` plugins.
+- [Radium](https://github.com/kmatheussen/radium) - Open-source tracker-hybrid DAW combining tracker sequencing with piano-roll editing, automation curves, and embedded `Pure Data` and `Faust` support.
+- [Zrythm](https://github.com/zrythm/zrythm) - Modern open-source DAW with full automation, chord pads, and `LV2`/`CLAP`/`VST3` plugin hosting.
 
 </details>
 
@@ -58,16 +62,28 @@ _VST, LV2, CLAP, AU, and standalone audio processing plugins and plugin hosts._
 
 _Languages, scriptable sound engines, and trackers for programmatic music generation and live coding._
 
+- [ChucK](https://github.com/ccrma/chuck) - Strongly-timed, concurrent audio programming language for real-time synthesis, algorithmic composition, and live coding.
+- [Csound](https://github.com/csound/csound) - Programmable sound and music computing system with CLI, C, and Python APIs, hundreds of DSP opcodes, and headless offline rendering.
 - [monome norns](https://github.com/monome/norns) - Open-source Linux/Raspberry Pi sound computer running `Lua` and `SuperCollider` scripts as programmable synthesizers, loopers, sequencers, and field-processing instruments (`GPL-3.0`).
+- [ORCA](https://github.com/hundredrabbits/Orca) - Esoteric two-dimensional live-coding sequencer that generates and routes `MIDI`, `OSC`, and `UDP` events in real time.
+- [Pure Data (Pd)](https://github.com/pure-data/pure-data) - Open-source visual dataflow audio programming language with headless CLI execution (`pd -nogui`), `OSC`, and the embeddable `libpd` engine.
+- [Sonic Pi](https://github.com/sonic-pi-net/sonic-pi) - Ruby-based live-coding synthesizer and sequencer backed by `SuperCollider` with `OSC` and `MIDI` control.
+- [Strudel](https://codeberg.org/uzu/strudel) - JavaScript and Web Audio port of `TidalCycles` for browser-based algorithmic pattern composition and live coding ([REPL](https://strudel.cc/)).
+- [SuperCollider](https://github.com/supercollider/supercollider) - Real-time audio synthesis server (`scsynth`/`supernova`) controllable over `OSC` and paired with `sclang`, well suited as a headless backend for agent-driven music generation.
+- [TidalCycles](https://tidalcycles.org/) - Functional live-coding pattern language driving `SuperDirt` and `SuperCollider` over `OSC`.
 
 </details>
 
-<details>
+<details open>
 <summary><h2 id="audio-editors-and-mastering">Audio Editors and Mastering</h2></summary>
 
 _Waveform editors, spectral processors, restoration tools, and mastering suites._
 
-<!-- Add entries in alphabetical order -->
+- [Audacity](https://github.com/audacity/audacity) - Cross-platform multi-track audio editor and recorder with `Nyquist` scripting, `mod-script-pipe` IPC automation, and `LV2`/`VST3` plugin support.
+- [Calf Studio Gear](https://github.com/calf-studio-gear/calf) - Open-source `LV2` and `JACK` mixing and mastering suite including equalizers, multiband compressors, limiters, analyzers, and reverbs.
+- [LSP Plugins](https://github.com/lsp-plugins/lsp-plugins) - Comprehensive Linux Studio Plugins collection of open-source mixing and mastering processors (EQs, compressors, limiters, impulse responses, and spectrum analyzers) in `LV2`, `VST3`, `CLAP`, and `JACK`.
+- [Sonic Visualiser](https://github.com/sonic-visualiser/sonic-visualiser) - Cross-platform audio inspection, spectrogram, and `Vamp` analysis plugin host for studying waveforms, pitch, tempo, and beat alignment.
+- [Tenacity](https://tenacityaudio.org/) - Community-maintained cross-platform fork of Audacity focused on privacy, multi-track editing, and `Nyquist` or Python named-pipe scripting.
 
 </details>
 
@@ -86,25 +102,43 @@ _Software for DJing, live looping, backing tracks, audio-reactive visuals, and s
 _SDKs, plugin frameworks, and real-time digital signal processing platforms for audio developers._
 
 - [Bela](https://github.com/BelaPlatform/Bela) - Ultra-low-latency embedded audio and sensor computing platform (core engine and browser IDE) supporting C++, Pure Data, SuperCollider, Faust, and Csound for real-time DSP and custom instruments.
+- [CLAP (CLever Audio Plugin)](https://github.com/free-audio/clap) - Modern, MIT-licensed audio plugin ABI supporting polyphonic modulation, thread pools, and extensible host-plugin communication.
+- [CPAL](https://github.com/RustAudio/cpal) - Low-level cross-platform Rust library for real-time audio I/O across `ALSA`, `JACK`, `CoreAudio`, `WASAPI`, and `WebAudio`.
+- [DawDreamer](https://github.com/DBraun/DawDreamer) - Python audio-processing framework built on `JUCE` supporting `VST`/`AU` plugins, `Faust` DSP, parameter automation, and headless offline DAW rendering.
+- [Faust](https://github.com/grame-cncm/faust) - Functional programming language for real-time audio DSP that compiles to C++, Rust, WebAssembly, `LV2`, `VST`, `CLAP`, `SuperCollider`, and `Pure Data`.
+- [Fundsp](https://github.com/SamiPerttu/fundsp) - Rust audio DSP and synthesis library for composable, zero-allocation real-time signal processing graphs.
+- [JUCE](https://github.com/juce-framework/JUCE) - Widely used C++ framework for building cross-platform DAWs, audio engines, and `VST3`/`AU`/`LV2` plugins.
+- [NIH-plug](https://github.com/robbert-vdh/nih-plug) - Rust audio plugin framework for building `VST3` and `CLAP` instruments and effects with minimal boilerplate.
+- [Pedalboard](https://github.com/spotify/pedalboard) - Fast Python library by Spotify for studio-quality audio processing, streaming I/O, and headless `VST3` and `Audio Unit` plugin hosting.
+- [Tracktion Engine](https://github.com/Tracktion/tracktion_engine) - Open-source C++ DAW engine built on `JUCE` providing timelines, tracks, clips, MIDI, automation, and plugin hosting for custom DAWs.
 
 </details>
 
 <details open>
 <summary><h2 id="cli-and-audio-utilities">CLI and Audio Utilities</h2></summary>
 
-_Command-line converters, voice/speech engines, metadata taggers, routing tools, and audio servers._
+_Command-line converters, voice/speech engines, plugin hosts, routing tools, and audio servers._
 
+- [Carla](https://github.com/falkTX/Carla) - Modular audio plugin host supporting `LV2`, `VST2`/`VST3`, `CLAP`, `AU`, and `SF2`/`SFZ` with headless CLI mode and `OSC` control.
+- [FFmpeg](https://github.com/FFmpeg/FFmpeg) - Universal command-line multimedia framework for audio decoding, encoding, filtering, mixing, and format conversion.
+- [FluidSynth](https://github.com/FluidSynth/fluidsynth) - Real-time software synthesizer and CLI/library renderer for `SoundFont` (`.sf2`/`.sf3`) instruments from MIDI files or live MIDI streams.
+- [JACK Audio Connection Kit](https://github.com/jackaudio/jack2) - Low-latency professional audio and MIDI routing server for interconnecting DAWs, synths, and headless engines.
+- [PipeWire](https://pipewire.org/) - Modern Linux low-latency multimedia server providing drop-in `JACK`, `PulseAudio`, and `ALSA` compatibility with graph-based routing.
 - [Piper](https://github.com/rhasspy/piper) - Fast, local neural text-to-speech (`TTS`) engine suitable for offline voice synthesis and vocal sample generation on CPUs and ARM boards (archived; `MIT`).
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - High-efficiency C/C++ port of OpenAI's Whisper speech-to-text model for local audio transcription and timing alignment (`MIT`).
 
 </details>
 
-<details>
+<details open>
 <summary><h2 id="learning-and-resources">Learning and Resources</h2></summary>
 
 _Books, tutorials, papers, and references on audio programming and sound design._
 
-<!-- Add entries in alphabetical order -->
+- [DSP Guide](https://www.dspguide.com/) - Complete free online edition of *The Scientist and Engineer's Guide to Digital Signal Processing* covering convolution, FFTs, digital filters, and audio signal processing.
+- [Introduction to Digital Filters](https://www.dsprelated.com/freebooks/filters/) - Free online textbook by Julius O. Smith III (Stanford CCRMA) covering digital filter theory and audio applications.
+- [MusicDSP.org](https://www.musicdsp.org/) - Community archive of open-source audio DSP algorithms, oscillators, filters, effects, and synthesis snippets.
+- [Physical Audio Signal Processing](https://www.dsprelated.com/freebooks/pasp/) - Free online textbook by Julius O. Smith III on digital waveguide synthesis, virtual musical instruments, and acoustic modeling.
+- [Web Audio API (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) - Comprehensive reference and guides for building browser-based synthesizers, sequencers, and DAWs with `AudioWorklet`.
 
 </details>
 
