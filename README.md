@@ -123,8 +123,8 @@ _Command-line converters, voice/speech engines, plugin hosts, routing tools, and
 - [FFmpeg](https://github.com/FFmpeg/FFmpeg) - Universal command-line multimedia framework for audio decoding, encoding, filtering, mixing, and format conversion.
 - [FluidSynth](https://github.com/FluidSynth/fluidsynth) - Real-time software synthesizer and CLI/library renderer for `SoundFont` (`.sf2`/`.sf3`) instruments from MIDI files or live MIDI streams.
 - [JACK Audio Connection Kit](https://github.com/jackaudio/jack2) - Low-latency professional audio and MIDI routing server for interconnecting DAWs, synths, and headless engines.
-- [PipeWire](https://pipewire.org/) - Modern Linux low-latency multimedia server providing drop-in `JACK`, `PulseAudio`, and `ALSA` compatibility with graph-based routing.
 - [Piper](https://github.com/rhasspy/piper) - Fast, local neural text-to-speech (`TTS`) engine suitable for offline voice synthesis and vocal sample generation on CPUs and ARM boards (archived; `MIT`).
+- [PipeWire](https://pipewire.org/) - Modern Linux low-latency multimedia server providing drop-in `JACK`, `PulseAudio`, and `ALSA` compatibility with graph-based routing.
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - High-efficiency C/C++ port of OpenAI's Whisper speech-to-text model for local audio transcription and timing alignment (`MIT`).
 
 </details>
