@@ -306,6 +306,7 @@ _Books, tutorials, DSP references, and free sound-effect, sample, and stem libra
 - [Free Music Archive](https://freemusicarchive.org/home) - Open archive of Creative Commons and royalty-free music tracks.
 - [Freesound](https://freesound.org/browse/) - Collaborative database of Creative Commons–licensed audio samples, field recordings, and sound effects.
 - [GameAudioGDC](https://sonniss.com/gameaudiogdc/) - Annual royalty-free, commercially usable sound-effects archive released by Sonniss for the Game Developers Conference.
+- [Internet Archive Prank Call Archive](https://archive.org/details/prankcallarchive) - Archival collection of spoken-word and telephone prank-call recordings for vocal sampling, skits, and sound-collage projects.
 - [Internet Archive Stems](https://archive.org/details/stems) - Free collection of studio multitracks and isolated audio stems for mixing, mastering, remixing, and audio-processing practice.
 - [Kenney Audio](https://kenney.nl/assets/category:Audio) - `CC0` game, UI, and interface sound-effect packs ready for music, games, and interactive audio.
 - [Musopen](https://musopen.org/music/) - Public-domain and Creative Commons library of classical music recordings and sheet music.
