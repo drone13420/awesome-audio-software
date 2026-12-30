@@ -296,6 +296,7 @@ _Books, tutorials, DSP references, and free sound-effect, sample, and stem libra
 - [Introduction to Digital Filters](https://www.dsprelated.com/freebooks/filters/) - Free online textbook by Julius O. Smith III (Stanford CCRMA) covering digital filter theory and audio applications.
 - [MusicDSP.org](https://www.musicdsp.org/) - Community archive of open-source audio DSP algorithms, oscillators, filters, effects, and synthesis snippets.
 - [Physical Audio Signal Processing](https://www.dsprelated.com/freebooks/pasp/) - Free online textbook by Julius O. Smith III on digital waveguide synthesis, virtual musical instruments, and acoustic modeling.
+- [Red Bull Music Academy: The Mirror](https://archive.org/details/redbullacademy) - Internet Archive mirror of 880+ Red Bull Music Academy artist lectures, studio interviews, and music-production talks.
 - [Web Audio API (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) - Comprehensive reference and guides for building browser-based synthesizers, sequencers, and DAWs with `AudioWorklet`.
 
 ### Sound Effects, Samples, and Stems
@@ -303,7 +304,9 @@ _Books, tutorials, DSP references, and free sound-effect, sample, and stem libra
 - [99Sounds](https://99sounds.org/free-sound-effects/) - Free royalty-free sound effects, foley, and sample packs created by sound designers.
 - [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/) - Archive of 33,000+ real-world sound effects available for personal, educational, and research use under the RemArc license.
 - [ccMixter](https://dig.ccmixter.org/) - Creative Commons music remix community sharing acapellas, vocal stems, and instrument samples.
+- [Cratediggers (Internet Archive)](https://archive.org/details/cratediggers) - Large Internet Archive collection of rare vinyl rips and obscure recordings curated for sample digging.
 - [Folksoundomy (Internet Archive)](https://archive.org/details/folksoundomy) - Volunteer-curated, collaboratively tagged Internet Archive collection of sounds, field recordings, music, and spoken-word audio.
+- [Folksoundomy: Sound Effects and Recorded Ambience](https://archive.org/details/folksoundomy_effects) - Curated Folksoundomy subcollection of sound-effect libraries and field-recorded ambiences.
 - [Free Music Archive](https://freemusicarchive.org/home) - Open archive of Creative Commons and royalty-free music tracks.
 - [Freesound](https://freesound.org/browse/) - Collaborative database of Creative Commons–licensed audio samples, field recordings, and sound effects.
 - [GameAudioGDC](https://sonniss.com/gameaudiogdc/) - Annual royalty-free, commercially usable sound-effects archive released by Sonniss for the Game Developers Conference.
@@ -311,7 +314,15 @@ _Books, tutorials, DSP references, and free sound-effect, sample, and stem libra
 - [Internet Archive Stems](https://archive.org/details/stems) - Free collection of studio multitracks and isolated audio stems for mixing, mastering, remixing, and audio-processing practice.
 - [Kenney Audio](https://kenney.nl/assets/category:Audio) - `CC0` game, UI, and interface sound-effect packs ready for music, games, and interactive audio.
 - [Musopen](https://musopen.org/music/) - Public-domain and Creative Commons library of classical music recordings and sheet music.
+- [Netfocus Universal Sound Library](https://archive.org/details/netfocusuniversal) - Internet Archive collection of 1,400+ categorized production sound effects and sound-design clips.
 - [OpenGameArt Sound](https://opengameart.org/art-search-advanced?field_art_type_tid%5B%5D=13) - Community-curated repository of open-licensed sound effects and audio assets.
+- [Promotions, Jingles and PSAs on the Radio](https://archive.org/details/radio-promos) - Internet Archive collection of vintage radio bumpers, jingles, and spoken-word PSAs useful for sampling and skits.
+- [Rave Archive (Internet Archive)](https://archive.org/details/ravearchive) - Archival collection of 1990s rave, jungle, and electronic live sets and recordings.
+- [Sample and Sample-Patch CDs (Internet Archive)](https://archive.org/details/samplecds) - Archive of 700+ classic 1990s and 2000s sample CDs and hardware sampler patch discs.
+- [Television Tunes (Internet Archive)](https://archive.org/details/tvtunes) - Large archive of television theme songs and broadcast audio snippets.
+- [The Lost Acidplanet (Internet Archive)](https://archive.org/details/acidplanet) - Archive of 74,000+ early-2000s loop-based electronic tracks and remixes from Acidplanet.
+- [The Rave Tapes (Internet Archive)](https://archive.org/details/ravetapes) - Digitized cassette rips of 1990s rave, breakbeat, and hardcore sets.
+- [USC Optical Sound Effects Library](https://archive.org/details/usc-sound-effect-archive) - Archive of 180+ vintage optical-film sound-effect reels from USC.
 
 </details>
 
