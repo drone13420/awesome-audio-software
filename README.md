@@ -229,6 +229,7 @@ _Model Context Protocol (MCP) servers, headless DAWs, and agent-controllable DSP
 _Books, tutorials, papers, and references on audio programming and sound design._
 
 - [DSP Guide](https://www.dspguide.com/) - Complete free online edition of *The Scientist and Engineer's Guide to Digital Signal Processing* covering convolution, FFTs, digital filters, and audio signal processing.
+- [Internet Archive Stems](https://archive.org/details/stems) - Free collection of studio multitracks and isolated audio stems for mixing, mastering, remixing, and audio-processing practice.
 - [Introduction to Digital Filters](https://www.dsprelated.com/freebooks/filters/) - Free online textbook by Julius O. Smith III (Stanford CCRMA) covering digital filter theory and audio applications.
 - [MusicDSP.org](https://www.musicdsp.org/) - Community archive of open-source audio DSP algorithms, oscillators, filters, effects, and synthesis snippets.
 - [Physical Audio Signal Processing](https://www.dsprelated.com/freebooks/pasp/) - Free online textbook by Julius O. Smith III on digital waveguide synthesis, virtual musical instruments, and acoustic modeling.
