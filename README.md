@@ -141,25 +141,47 @@ _Command-line converters, voice/speech engines, plugin hosts, routing tools, and
 <details open>
 <summary><h2 id="ai-audio-voice-and-music-generation">AI Audio, Voice, and Music Generation</h2></summary>
 
-_Neural voice conversion, cloning, text-to-speech, stem separation, denoising, audio-to-MIDI, and AI music generation tools._
+_Neural singing voice synthesis, vocal conversion, speech synthesis, stem separation, denoising, audio-to-MIDI, and AI music generation tools._
 
-- [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5) - Open-source local music generation foundation model supporting full songs with lyrics and cross-platform GPU acceleration (`CUDA`, `ROCm`, `Apple Silicon`, `Intel`; `MIT`).
+### Vocal Generation and Singing Voice Synthesis
+
 - [Applio](https://github.com/IAHispano/Applio) - Modern open-source voice conversion and training platform built around `RVC` with a web UI, plugin system, and TTS integration (`MIT`).
-- [audio-separator](https://github.com/nomadkaraoke/python-audio-separator) - CLI tool and Python package for vocal and instrument stem separation using `UVR`, `MDX-Net`, `Roformer`, and `Demucs` models (`MIT`).
-- [AudioCraft](https://github.com/facebookresearch/audiocraft) - Meta's PyTorch library for deep-learning audio generation and compression, featuring `MusicGen`, `AudioGen`, and `EnCodec` (`MIT`).
-- [Basic Pitch](https://github.com/spotify/basic-pitch) - Lightweight neural audio-to-MIDI converter by Spotify supporting polyphonic transcription and pitch-bend detection (`Apache-2.0`).
-- [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) - Low-complexity Rust and Python deep-learning speech enhancement and noise suppression framework with a real-time `LADSPA` plugin.
-- [Demucs](https://github.com/facebookresearch/demucs) - Deep-learning music source separation framework splitting mixed audio into vocals, drums, bass, and other stems (archived; `MIT`).
-- [DiffRhythm](https://github.com/ASLP-lab/DiffRhythm) - Fast end-to-end latent-diffusion model for generating full-length songs with vocals and accompaniment (`Apache-2.0`).
+- [DDSP-SVC](https://github.com/yxlllc/DDSP-SVC) - Real-time end-to-end singing voice conversion (`SVC`) system based on Differentiable Digital Signal Processing (`DDSP`) with fast training and low hardware requirements (`MIT`).
+- [DiffSinger (OpenVPI)](https://github.com/openvpi/DiffSinger) - Actively maintained shallow-diffusion singing voice synthesis (`SVS`) engine supporting expressive pitch, variance, and acoustic modeling for custom neural voicebanks (`Apache-2.0`; based on [MoonInTheRiver/DiffSinger](https://github.com/MoonInTheRiver/DiffSinger), `MIT`).
+- [Fish Diffusion](https://github.com/fishaudio/fish-diffusion) - Modular open-source PyTorch training and inference framework for singing voice conversion (`SVC`), singing voice synthesis (`SVS`), and TTS (`MIT`).
+- [MakeDiffSinger](https://github.com/openvpi/MakeDiffSinger) - Dataset preparation pipelines and alignment tools for building custom `DiffSinger` singing voicebanks from vocal recordings (`BSD-3-Clause`).
+- [NNSVS](https://github.com/nnsvs/nnsvs) - Neural network-based singing voice synthesis library powering `ENUNU` AI singers in `OpenUtau` and `UTAU` (`MIT`).
+- [OpenUtau](https://github.com/openutau/OpenUtau) - Cross-platform open-source singing synthesis workstation and piano-roll vocal editor supporting `DiffSinger` neural voicebanks, `ENUNU`, and `UTAU` resamplers (`MIT`).
+- [Realtime Voice Changer (w-okada)](https://github.com/w-okada/voice-changer) - Cross-platform real-time AI voice changer supporting `RVC` and other neural voice conversion models with low-latency audio routing.
+- [RVC (Retrieval-based Voice Conversion)](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) - Open-source VITS-based voice conversion WebUI and training framework capable of training custom singing and speaking voice models from under 10 minutes of audio (`MIT`).
+- [Seed-VC](https://github.com/Plachtaa/seed-vc) - Zero-shot speech and singing voice conversion (`SVC`) framework with real-time inference support (archived; `GPL-3.0`).
+- [So-VITS-SVC](https://github.com/svc-develop-team/so-vits-svc) - SoftVC VITS singing voice conversion (`SVC`) framework for neural vocal timbre transfer (archived; `AGPL-3.0`).
+- [SoulX-Singer](https://github.com/Soul-AILab/SoulX-Singer) - High-fidelity zero-shot singing voice synthesis (`SVS`) and singing voice conversion model generating realistic vocals from lyrics, MIDI, or reference singing (`Apache-2.0`).
+- [YingMusic-SVC](https://github.com/GiantAILab/YingMusic-SVC) - Zero-shot singing voice conversion model designed for robust vocal timbre transfer in music production (`MIT`).
+
+### Speech Synthesis and Voice Studios
+
 - [F5-TTS](https://github.com/SWivid/F5-TTS) - Flow-matching zero-shot text-to-speech and voice-cloning engine with CLI, Gradio UI, and multi-style speech synthesis (`MIT`).
 - [Fish Speech](https://github.com/fishaudio/fish-speech) - Open-source multilingual text-to-speech and zero-shot voice cloning framework with web UI and API server.
 - [Kokoro](https://github.com/hexgrad/kokoro) - Lightweight 82M-parameter neural text-to-speech engine delivering fast, natural local speech synthesis (`Apache-2.0`).
-- [Realtime Voice Changer (w-okada)](https://github.com/w-okada/voice-changer) - Cross-platform real-time AI voice changer supporting `RVC` and other neural voice conversion models with low-latency audio routing.
-- [RVC (Retrieval-based Voice Conversion)](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) - Open-source VITS-based voice conversion WebUI and training framework capable of training custom singing and speaking voice models from under 10 minutes of audio (`MIT`).
-- [Stable Audio Tools](https://github.com/Stability-AI/stable-audio-tools) - Open-source generative audio toolkit and inference/training framework powering `Stable Audio Open` for text-to-audio and sound design (`MIT`).
-- [Ultimate Vocal Remover (UVR)](https://github.com/Anjok07/ultimatevocalremovergui) - Cross-platform open-source desktop GUI for isolating vocals, instrumentals, and multi-track stems using deep neural networks (`MDX-Net`, `VR`, `Demucs`).
 - [Voicebox](https://github.com/jamiepine/voicebox) - Open-source local AI voice studio supporting zero-shot voice cloning, dictation, and multi-engine speech synthesis (`MIT`).
+
+### AI Music and Audio Generation
+
+- [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5) - Open-source local music generation foundation model supporting full songs with lyrics and cross-platform GPU acceleration (`CUDA`, `ROCm`, `Apple Silicon`, `Intel`; `MIT`).
+- [Amphion](https://github.com/open-mmlab/Amphion) - Open-source PyTorch toolkit for audio, music, and speech generation featuring singing voice conversion (`SVC`), singing voice synthesis (`SVS`), zero-shot TTS, and neural vocoders (`MIT`).
+- [AudioCraft](https://github.com/facebookresearch/audiocraft) - Meta's PyTorch library for deep-learning audio generation and compression, featuring `MusicGen`, `AudioGen`, and `EnCodec` (`MIT`).
+- [DiffRhythm](https://github.com/ASLP-lab/DiffRhythm) - Fast end-to-end latent-diffusion model for generating full-length songs with vocals and accompaniment (`Apache-2.0`).
+- [Stable Audio Tools](https://github.com/Stability-AI/stable-audio-tools) - Open-source generative audio toolkit and inference/training framework powering `Stable Audio Open` for text-to-audio and sound design (`MIT`).
 - [YuE](https://github.com/multimodal-art-projection/YuE) - Open full-song music generation model supporting lyrics-to-song synthesis, zero-shot covers, and multi-genre arrangement (`Apache-2.0`).
+
+### Stem Separation, Restoration, and Transcription
+
+- [audio-separator](https://github.com/nomadkaraoke/python-audio-separator) - CLI tool and Python package for vocal and instrument stem separation using `UVR`, `MDX-Net`, `Roformer`, and `Demucs` models (`MIT`).
+- [Basic Pitch](https://github.com/spotify/basic-pitch) - Lightweight neural audio-to-MIDI converter by Spotify supporting polyphonic transcription and pitch-bend detection (`Apache-2.0`).
+- [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) - Low-complexity Rust and Python deep-learning speech enhancement and noise suppression framework with a real-time `LADSPA` plugin.
+- [Demucs](https://github.com/facebookresearch/demucs) - Deep-learning music source separation framework splitting mixed audio into vocals, drums, bass, and other stems (archived; `MIT`).
+- [Ultimate Vocal Remover (UVR)](https://github.com/Anjok07/ultimatevocalremovergui) - Cross-platform open-source desktop GUI for isolating vocals, instrumentals, and multi-track stems using deep neural networks (`MDX-Net`, `VR`, `Demucs`).
 
 </details>
 
