@@ -102,11 +102,13 @@ _VST, LV2, LADSPA, CLAP, AU, and standalone audio processing plugins and plugin 
 - [NeuralPi](https://github.com/GuitarML/NeuralPi) - Real-time neural-network amplifier and audio effects emulator built for Linux and Raspberry Pi (`GPL-3.0`).
 - [Neutone SDK](https://github.com/Neutone/neutone_sdk) - Open-source PyTorch SDK for wrapping and running real-time neural audio and voice-processing models inside DAWs via the `Neutone` `VST3`/`AU` plugin (`LGPL-2.1`).
 - [Noise Repellent](https://github.com/lucianodato/noise-repellent) - Open-source broadband audio noise reduction plugin built with `JUCE` (`VST3`, `AU`, `LV2`).
+- [PaulXStretch](https://github.com/essej/paulxstretch) - Cross-platform extreme spectral time-stretching plugin and standalone app based on `PaulStretch` (`VST3`, `AU`, `AUv3`).
 - [pi-Stomp](https://github.com/TreeFallSound/pi-stomp) - Open-source Linux/Raspberry Pi multi-effects platform running 600+ `LV2` effects, Neural Amp Models (`NAM`), and synth plugins with web-based pedalboard routing (`AGPL-3.0`, [manual](https://treefallsound.github.io/pistomp-manual/home/)).
 - [QDelay](https://github.com/tiagolr/qdelay) - Open-source modern dual, ping-pong, and tape delay plugin with ducking, pitch shifting, and modulation (`VST3`, `AU`, `LV2`, `CLAP`; `GPL-3.0`).
 - [Ratatouille.lv2](https://github.com/brummer10/Ratatouille.lv2) - Open-source neural amp/pedal model loader (`NAM`, `AIDA-X`, `RTNeural`) and dual IR convolver (`LV2`, `CLAP`, `VST2`; `BSD-3-Clause`).
 - [Rubber Band](https://github.com/breakfastquay/rubberband) - High-quality open-source audio time-stretching and pitch-shifting library, CLI, and `LADSPA`/`LV2` plugin (`GPL-2.0`).
 - [SWH Plugins](https://github.com/swh/ladspa) - Steve Harris's classic collection of 90+ `LADSPA` audio effects covering dynamics, EQs, filters, reverbs, ring modulators, and distortion (`GPL-2.0`; see also the `LV2` port [swh/lv2](https://github.com/swh/lv2), `GPL-3.0`).
+- [VoxSync](https://github.com/liamhiggins2011/voxsync) - Open-source vocal alignment plugin lining up a dub or sample vocal's timing, pitch, and level to a guide track (`VST3`, `CLAP`, standalone; `GPL-3.0`).
 - [Wolf Shaper](https://github.com/wolf-plugins/wolf-shaper) - Open-source waveshaper distortion plugin with a spline-based graph editor (`LV2`, `VST`, `CLAP`, `JACK`; `GPL-3.0`).
 - [x42-autotune (fat1.lv2)](https://github.com/x42/fat1.lv2) - Real-time vocal auto-tuner and pitch-correction `LV2` plugin based on Fons Adriaensen's `AT1` (`GPL-2.0`).
 - [x42-plugins](https://github.com/x42/x42-plugins) - Comprehensive open-source `LV2` audio plugins suite by Robin Gareus including parametric EQs, convolution reverb, rotary speaker, meters, and tuners.
@@ -166,21 +168,30 @@ _Software for DJing, live looping, backing tracks, audio-reactive visuals, and s
 
 _SDKs, plugin frameworks, and real-time digital signal processing platforms for audio developers._
 
+- [aubio](https://github.com/aubio/aubio) - C and Python audio analysis library for onset detection, beat/tempo tracking, pitch tracking, and note segmentation (`GPL-3.0`).
 - [Bela](https://github.com/BelaPlatform/Bela) - Ultra-low-latency embedded audio and sensor computing platform (core engine and browser IDE) supporting C++, Pure Data, SuperCollider, Faust, and Csound for real-time DSP and custom instruments.
+- [Bungee](https://github.com/bungee-audio-stretch/bungee) - Modern C++ library for high-quality real-time and offline audio time-stretching and pitch-shifting (`MPL-2.0`).
 - [CLAP (CLever Audio Plugin)](https://github.com/free-audio/clap) - Modern, MIT-licensed audio plugin ABI supporting polyphonic modulation, thread pools, and extensible host-plugin communication.
 - [CPAL](https://github.com/RustAudio/cpal) - Low-level cross-platform Rust library for real-time audio I/O across `ALSA`, `JACK`, `CoreAudio`, `WASAPI`, and `WebAudio`.
 - [DaisySP](https://github.com/daisyaudio/DaisySP) - Open-source C++ audio DSP library powering the Electro-Smith Daisy platform, including oscillators, filters, loopers, reverbs, delays, and distortion modules (`MIT`).
 - [DawDreamer](https://github.com/DBraun/DawDreamer) - Python audio-processing framework built on `JUCE` supporting `VST`/`AU` plugins, `Faust` DSP, parameter automation, and headless offline DAW rendering.
+- [Essentia](https://github.com/MTG/essentia) - Open-source C++ and Python library for audio analysis and music information retrieval including BPM, beatgrid, key, chord, and spectral descriptors (`AGPL-3.0`).
 - [Faust](https://github.com/grame-cncm/faust) - Functional programming language for real-time audio DSP that compiles to C++, Rust, WebAssembly, `LV2`, `VST`, `CLAP`, `SuperCollider`, and `Pure Data`.
 - [FluCoMa](https://github.com/flucoma/flucoma-core) - Fluid Corpus Manipulation toolkit for concatenative synthesis, spectral decomposition, and timbre-based sample mashing across `SuperCollider`, `Pure Data`, `Max`, and CLI (`BSD-3-Clause`).
 - [Fundsp](https://github.com/SamiPerttu/fundsp) - Rust audio DSP and synthesis library for composable, zero-allocation real-time signal processing graphs.
 - [JUCE](https://github.com/juce-framework/JUCE) - Widely used C++ framework for building cross-platform DAWs, audio engines, and `VST3`/`AU`/`LV2` plugins.
+- [libKeyFinder](https://github.com/mixxxdj/libkeyfinder) - Open-source C++ library for estimating the musical key of digital audio tracks for harmonic matching (`GPL-3.0`).
+- [librosa](https://github.com/librosa/librosa) - Standard Python library for music and audio analysis covering beat tracking, chroma/key estimation, pitch shifting, and phase-vocoder time stretching (`ISC`).
+- [madmom](https://github.com/CPJKU/madmom) - Python audio and music signal-processing library specializing in neural onset, beat, downbeat, and tempo tracking.
 - [MTS-ESP](https://github.com/ODDSound/MTS-ESP) - Open-source C/C++ microtuning library developed by ODDSound in collaboration with Aphex Twin for dynamic real-time microtonal tuning across DAWs and plugins (`0BSD`).
 - [Mutable Instruments (eurorack)](https://github.com/pichenettes/eurorack) - Open-source C++ DSP firmware and schematics for Mutable Instruments Eurorack synthesizer and effects modules (`Braids`, `Plaits`, `Rings`, `Clouds`, `Elements`, and more).
 - [NIH-plug](https://github.com/robbert-vdh/nih-plug) - Rust audio plugin framework for building `VST3` and `CLAP` instruments and effects with minimal boilerplate.
+- [Parselmouth](https://github.com/YannickJadoul/Parselmouth) - Python library wrapping `Praat` for programmatic formant extraction, pitch contour editing, duration warping, and vocal manipulation (`GPL-3.0`).
 - [Pedalboard](https://github.com/spotify/pedalboard) - Fast Python library by Spotify for studio-quality audio processing, streaming I/O, and headless `VST3` and `Audio Unit` plugin hosting.
 - [Signalsmith DSP](https://github.com/Signalsmith-Audio/dsp) - Header-only C++ audio DSP library providing fractional delay lines, FFTs, filters, pitch shifting, and reverb building blocks (`MIT`).
+- [Signalsmith Stretch](https://github.com/Signalsmith-Audio/signalsmith-stretch) - Header-only C++11 polyphonic pitch-shifting and time-stretching library designed for real-time and offline audio (`MIT`).
 - [Tracktion Engine](https://github.com/Tracktion/tracktion_engine) - Open-source C++ DAW engine built on `JUCE` providing timelines, tracks, clips, MIDI, automation, and plugin hosting for custom DAWs.
+- [WORLD Vocoder](https://github.com/mmorise/World) - High-quality speech analysis, manipulation, and resynthesis vocoder separating F0, spectral envelope (formants), and aperiodicity (see also Python wrapper [pyworld](https://github.com/JeremyCCHsu/Python-Wrapper-for-World-Vocoder), `MIT`).
 
 </details>
 
@@ -190,12 +201,17 @@ _SDKs, plugin frameworks, and real-time digital signal processing platforms for 
 _Command-line converters, voice/speech engines, plugin hosts, routing tools, and audio servers._
 
 - [Carla](https://github.com/falkTX/Carla) - Modular audio plugin host supporting `LV2`, `VST2`/`VST3`, `CLAP`, `AU`, and `SF2`/`SFZ` with headless CLI mode and `OSC` control.
+- [Faster-Whisper](https://github.com/SYSTRAN/faster-whisper) - Fast `CTranslate2`-accelerated implementation of OpenAI Whisper speech-to-text for local vocal transcription (`MIT`).
 - [FFmpeg](https://github.com/FFmpeg/FFmpeg) - Universal command-line multimedia framework for audio decoding, encoding, filtering, mixing, and format conversion.
 - [FluidSynth](https://github.com/FluidSynth/fluidsynth) - Real-time software synthesizer and CLI/library renderer for `SoundFont` (`.sf2`/`.sf3`) instruments from MIDI files or live MIDI streams.
 - [JACK Audio Connection Kit](https://github.com/jackaudio/jack2) - Low-latency professional audio and MIDI routing server for interconnecting DAWs, synths, and headless engines.
+- [Montreal Forced Aligner (MFA)](https://github.com/MontrealCorpusTools/Montreal-Forced-Aligner) - `Kaldi`-based command-line forced aligner producing word- and phoneme-level timestamps from audio and transcripts (`MIT`).
+- [PaulStretch](https://github.com/paulnasca/paulstretch_cpp) - Extreme audio time-stretching tool for turning short samples and vocal clips into ambient textures (`GPL-2.0`).
 - [Piper](https://github.com/rhasspy/piper) - Fast, local neural text-to-speech (`TTS`) engine suitable for offline voice synthesis and vocal sample generation on CPUs and ARM boards (archived; `MIT`).
 - [PipeWire](https://pipewire.org/) - Modern Linux low-latency multimedia server providing drop-in `JACK`, `PulseAudio`, and `ALSA` compatibility with graph-based routing.
+- [Praat](https://github.com/praat/praat.github.io) - Open-source phonetics and speech-analysis workstation for inspecting and manipulating formants, pitch contours, intensity, and duration.
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - High-efficiency C/C++ port of OpenAI's Whisper speech-to-text model for local audio transcription and timing alignment (`MIT`).
+- [WhisperX](https://github.com/m-bain/whisperX) - Batched Whisper speech-to-text pipeline with `wav2vec2` forced alignment for accurate word-level timestamps and speaker diarization (`BSD-2-Clause`).
 
 </details>
 
@@ -258,20 +274,25 @@ _Neural singing voice synthesis, vocal conversion, speech synthesis, stem separa
 - [audio-separator](https://github.com/nomadkaraoke/python-audio-separator) - CLI tool and Python package for vocal and instrument stem separation using `UVR`, `MDX-Net`, `Roformer`, and `Demucs` models (`MIT`).
 - [AudioSep](https://github.com/Audio-AGI/AudioSep) - Open-domain audio separation foundation model driven by natural-language text queries (`MIT`).
 - [Basic Pitch](https://github.com/spotify/basic-pitch) - Lightweight neural audio-to-MIDI converter by Spotify supporting polyphonic transcription and pitch-bend detection (`Apache-2.0`).
+- [beat_this](https://github.com/CPJKU/beat_this) - Accurate, generalizable neural beat and downbeat tracker for tempo-syncing clips and building beatgrids (`MIT`).
 - [BS-RoFormer](https://github.com/lucidrains/BS-RoFormer) - Band-Split and Mel-Band Rotary Transformer (`RoFormer`) neural network architecture for high-accuracy music source separation (`MIT`).
 - [BSRoformer.cpp](https://github.com/chenmozhijin/BSRoformer.cpp) - Pure C++ `GGML`-based inference engine for running `BS-RoFormer` and `Mel-Band RoFormer` vocal separation models without Python (`MIT`).
 - [ClearerVoice-Studio](https://github.com/modelscope/ClearerVoice-Studio) - Open-source AI speech processing toolkit with pretrained `FRCRN` and `MossFormer` models for speech separation, enhancement, super-resolution, and target speaker extraction (`Apache-2.0`).
+- [CREPE](https://github.com/marl/crepe) - Convolutional neural network monophonic pitch (F0) tracker operating directly on raw waveforms (`MIT`; see also PyTorch port [torchcrepe](https://github.com/maxrmorrison/torchcrepe), `MIT`).
 - [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) - Low-complexity Rust and Python deep-learning speech enhancement and noise suppression framework with a real-time `LADSPA` plugin.
 - [DeFormer](https://github.com/facebookresearch/DeFormer) - Meta FAIR latent-based music source separation model decomposing stereo mixes into 12 instrument-group stems beyond the standard 4-stem split ([project page](https://facebookresearch.github.io/DeFormer/)).
 - [Demucs](https://github.com/facebookresearch/demucs) - Deep-learning music source separation framework splitting mixed audio into vocals, drums, bass, and other stems (archived; `MIT`).
 - [MIMO Audio Separation](https://github.com/SonyResearch/mimo-audio-separation) - Sony Research's iterative audio separation framework with mixture consistency supporting `BS-RoFormer`, `Mel-RoFormer`, and `SCNet` backbones (`MIT`).
 - [Music-Source-Separation-Training (MSST)](https://github.com/ZFTurbo/Music-Source-Separation-Training) - Unified PyTorch training and inference framework for `BS-RoFormer`, `Mel-Band RoFormer`, `SCNet`, `HTDemucs`, and multi-stem separation models (`MIT`).
 - [Open-Unmix](https://github.com/sigsep/open-unmix-pytorch) - Reference PyTorch music source separation model and training pipeline for vocals, drums, bass, and other stems (`MIT`).
+- [PENN](https://github.com/interactiveaudiolab/penn) - Pitch Estimating Neural Networks library for fast, accurate monophonic F0 pitch tracking (`MIT`).
+- [RMVPE](https://github.com/Dream-High/RMVPE) - Robust neural vocal pitch (F0) estimator designed to track singing melodies inside noisy and polyphonic music mixes (`Apache-2.0`).
 - [SAM Audio](https://github.com/facebookresearch/sam-audio) - Meta AI's Segment Anything for Audio model isolating target sounds and residuals using text, visual-mask, and time-span prompts.
 - [SCNet](https://github.com/starrytong/SCNet) - Sparse Compression Network for low-complexity, high-accuracy 4-stem music source separation (`MIT`).
 - [Spleeter](https://github.com/deezer/spleeter) - Deezer's fast 2-, 4-, and 5-stem audio source separation library and CLI (`MIT`).
 - [STARS](https://github.com/gwx314/STARS) - Unified PyTorch framework for singing voice transcription, forced alignment, and vocal style annotation (`MIT`).
 - [Stem Fission](https://github.com/facebookresearch/stem-fission) - Meta AI Research's open-source music source separation model splitting songs into vocals, bass, drums, and other instruments (`MIT`).
+- [SwiftF0](https://github.com/lars76/swift-f0) - Fast, lightweight CNN fundamental-frequency (F0) pitch detector with ONNX support (`MIT`).
 - [Ultimate Vocal Remover (UVR)](https://github.com/Anjok07/ultimatevocalremovergui) - Cross-platform open-source desktop GUI for isolating vocals, instrumentals, and multi-track stems using deep neural networks (`MDX-Net`, `VR`, `Demucs`).
 
 </details>
