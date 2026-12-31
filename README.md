@@ -254,11 +254,23 @@ _Neural singing voice synthesis, vocal conversion, speech synthesis, stem separa
 
 ### Stem Separation, Restoration, and Transcription
 
+- [Apollo](https://github.com/JusperLee/Apollo) - Deep-learning music restoration model for repairing lossy compressed audio (`MP3`) back toward lossless fidelity.
 - [audio-separator](https://github.com/nomadkaraoke/python-audio-separator) - CLI tool and Python package for vocal and instrument stem separation using `UVR`, `MDX-Net`, `Roformer`, and `Demucs` models (`MIT`).
+- [AudioSep](https://github.com/Audio-AGI/AudioSep) - Open-domain audio separation foundation model driven by natural-language text queries (`MIT`).
 - [Basic Pitch](https://github.com/spotify/basic-pitch) - Lightweight neural audio-to-MIDI converter by Spotify supporting polyphonic transcription and pitch-bend detection (`Apache-2.0`).
+- [BS-RoFormer](https://github.com/lucidrains/BS-RoFormer) - Band-Split and Mel-Band Rotary Transformer (`RoFormer`) neural network architecture for high-accuracy music source separation (`MIT`).
+- [BSRoformer.cpp](https://github.com/chenmozhijin/BSRoformer.cpp) - Pure C++ `GGML`-based inference engine for running `BS-RoFormer` and `Mel-Band RoFormer` vocal separation models without Python (`MIT`).
+- [ClearerVoice-Studio](https://github.com/modelscope/ClearerVoice-Studio) - Open-source AI speech processing toolkit with pretrained `FRCRN` and `MossFormer` models for speech separation, enhancement, super-resolution, and target speaker extraction (`Apache-2.0`).
 - [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) - Low-complexity Rust and Python deep-learning speech enhancement and noise suppression framework with a real-time `LADSPA` plugin.
 - [Demucs](https://github.com/facebookresearch/demucs) - Deep-learning music source separation framework splitting mixed audio into vocals, drums, bass, and other stems (archived; `MIT`).
+- [MIMO Audio Separation](https://github.com/SonyResearch/mimo-audio-separation) - Sony Research's iterative audio separation framework with mixture consistency supporting `BS-RoFormer`, `Mel-RoFormer`, and `SCNet` backbones (`MIT`).
+- [Music-Source-Separation-Training (MSST)](https://github.com/ZFTurbo/Music-Source-Separation-Training) - Unified PyTorch training and inference framework for `BS-RoFormer`, `Mel-Band RoFormer`, `SCNet`, `HTDemucs`, and multi-stem separation models (`MIT`).
+- [Open-Unmix](https://github.com/sigsep/open-unmix-pytorch) - Reference PyTorch music source separation model and training pipeline for vocals, drums, bass, and other stems (`MIT`).
+- [SAM Audio](https://github.com/facebookresearch/sam-audio) - Meta AI's Segment Anything for Audio model isolating target sounds and residuals using text, visual-mask, and time-span prompts.
+- [SCNet](https://github.com/starrytong/SCNet) - Sparse Compression Network for low-complexity, high-accuracy 4-stem music source separation (`MIT`).
+- [Spleeter](https://github.com/deezer/spleeter) - Deezer's fast 2-, 4-, and 5-stem audio source separation library and CLI (`MIT`).
 - [STARS](https://github.com/gwx314/STARS) - Unified PyTorch framework for singing voice transcription, forced alignment, and vocal style annotation (`MIT`).
+- [Stem Fission](https://github.com/facebookresearch/stem-fission) - Meta AI Research's open-source music source separation model splitting songs into vocals, bass, drums, and other instruments (`MIT`).
 - [Ultimate Vocal Remover (UVR)](https://github.com/Anjok07/ultimatevocalremovergui) - Cross-platform open-source desktop GUI for isolating vocals, instrumentals, and multi-track stems using deep neural networks (`MDX-Net`, `VR`, `Demucs`).
 
 </details>
