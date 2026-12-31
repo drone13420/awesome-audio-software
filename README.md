@@ -16,6 +16,7 @@ A collection of notable open-source and cross-platform audio software—spanning
 - [CLI and Audio Utilities](#cli-and-audio-utilities)
 - [AI Audio, Voice, and Music Generation](#ai-audio-voice-and-music-generation)
 - [MCP and AI Agent Audio Tools](#mcp-and-ai-agent-audio-tools)
+- [Suggested Pipelines](#suggested-pipelines)
 - [Learning and Resources](#learning-and-resources)
 - [Communities](#communities)
 - [Contributing](#contributing)
@@ -316,6 +317,24 @@ _Model Context Protocol (MCP) servers, headless DAWs, and agent-controllable DSP
 - [reaper-mcp (bonfire-systems)](https://github.com/bonfire-systems/reaper-mcp) - REAPER DAW MCP server exposing 61 tools for project management, tracks, MIDI, FX, mixing, mastering, rendering, and audio analysis.
 - [Reaper-MCP (xDarkzx)](https://github.com/xDarkzx/Reaper-MCP) - Local REAPER MCP server with 181 production tools covering composition, genre-aware mixing/mastering profiles, and post-production QC.
 - [total-reaper-mcp](https://github.com/shiehn/total-reaper-mcp) - REAPER DAW MCP server targeting full `ReaScript` API coverage for deep programmatic control.
+
+</details>
+
+<details open>
+<summary><h2 id="suggested-pipelines">Suggested Pipelines</h2></summary>
+
+_End-to-end workflows combining tools from this list for common music production, sampling, and audio-engineering tasks._
+
+### Vocal Clip Matching and Integration
+
+_Adapt an external vocal clip, speech sample, or acapella to fit into a target song with a different tempo, key, and sonic character._
+
+1. **Isolate & Analyze the Target Song** - Split the target track into stems with `DeFormer`, `Stem Fission`, `BS-RoFormer`, or `Ultimate Vocal Remover (UVR)`. Detect the target **BPM and beatgrid** (`beat_this`, `madmom`, `Essentia`, `aubio`) and **musical key** (`libKeyFinder`, `Essentia`, `librosa`).
+2. **Clean & Isolate the Source Clip** - Remove background music or noise from the vocal clip using `audio-separator`, `DeepFilterNet`, or `Noise Repellent` so stretching and pitch tracking operate on a clean monophonic voice.
+3. **Transcribe & Force-Align Words/Syllables** - Generate word- or phoneme-level timestamps with `WhisperX`, `Faster-Whisper`, `Montreal Forced Aligner (MFA)`, or `STARS` so syllables and phrasing can be chopped or snapped onto the target beatgrid.
+4. **Time-Stretch to the Target Tempo** - Use `Signalsmith Stretch`, `Bungee`, or `Rubber Band` for transparent tempo matching (avoiding chipmunk artifacts), `VoxSync` to align timing, pitch, and level to a guide vocal, or `PaulStretch` / `PaulXStretch` for extreme ambient textures.
+5. **Track Pitch (F0) & Preserve/Shift Formants** - Extract the vocal pitch curve with `RMVPE` (robust on polyphonic/noisy clips), `SwiftF0`, `PENN`, or `CREPE` (`torchcrepe`). Analyze and adjust formants independently of pitch using `Praat`, `Parselmouth`, or `WORLD Vocoder` (`pyworld`).
+6. **Retune, Convert, & Blend into the Mix** - Snap notes to the target scale with `x42-autotune (fat1.lv2)` or re-sing/transfer timbre with `RVC`, `Applio`, or `DDSP-SVC`. Match tonal balance and space using `ZL Equalizer`, `LSP Plugins`, `Dragonfly Reverb`, and `QDelay` inside a DAW such as `Ardour` or `REAPER` (or automate via `Pedalboard` / `DawDreamer`).
 
 </details>
 
